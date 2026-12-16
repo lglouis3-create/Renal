@@ -61,6 +61,9 @@ DEENT REPO as a good reference."
   `src/examfold_ui.js`, tests `examfold_test.js`, `examswitch_test.js`). Not in the kit yet: kit port
   queue item 37.
 - Not picked: no-going-back practice exams (strict-exam-mode). Leave off.
+- Louis, 2026-12-16: "when the slides and transcripts come in, evaluate and see if the structure viewer
+  and layout is still a good option". So at the first ingest, check both against the Renal decks and
+  transcripts before switching either on, and report the result to him.
 - Both v2-deent features are built into the kit first (skill rule: never copy another course's files by
   hand), then switched on here. Both save a setting in the browser (exam shown, folders open; atlas study
   controls); Louis picked them on 2026-12-16, which is his yes to that storage for this course.
