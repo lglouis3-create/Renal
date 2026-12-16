@@ -46,9 +46,32 @@ Lecture schedule (syllabus, class outline):
 - Exam 4: Tue 2/2 Long dialysis (DiPiro 67); Wed 2/3 Smith, Yendapally transplant (Katzung 55;
   Foye 15); Thu 2/4 and Fri 2/5 Long transplant (Canvas).
 
+## Features Louis picked (2026-12-16, task thread)
+His words: "Fill-in and matching, Calculation practice, Structure viewer, and One folder per exam.
+One folder per exam and when each opens it has the specific professors split up. I would use the
+DEENT REPO as a good reference."
+- Fill-in and matching on practice exams: core `exams[].typed: true` and `blanks: n` (syllabus names
+  fill in the blank and matching). Turn on per exam once that exam is published.
+- Calculation practice: core `numeric` (typed number with units), plus kit module
+  `wrong-number-diagnosis` where worked steps exist. Only once the slides show calculations
+  (renal dosing, acid-base); no calculation is written before a slide supports it.
+- Structure viewer: `structure-atlas` v2-deent (DEENT `src/atlas_ui.js`, `gen_atlas.py`, `mol_ui.js`,
+  `exfig_ui.js`). For Dr. Yendapally's lectures (Foye's). Not in the kit yet: kit port queue item 41.
+- One folder per exam, each split by professor inside: `exam-groups` v2-deent (DEENT
+  `src/examfold_ui.js`, tests `examfold_test.js`, `examswitch_test.js`). Not in the kit yet: kit port
+  queue item 37.
+- Not picked: no-going-back practice exams (strict-exam-mode). Leave off.
+- Both v2-deent features are built into the kit first (skill rule: never copy another course's files by
+  hand), then switched on here. Both save a setting in the browser (exam shown, folders open; atlas study
+  controls); Louis picked them on 2026-12-16, which is his yes to that storage for this course.
+
 ## Waiting on Louis
-- Feature picks and the skill list (see `reviews/OPEN_QUESTIONS.md`).
-- The first slide decks and transcripts in the Drive folder.
+- The first slide decks and transcripts in the Drive folder (classes start Mon 1/4).
+
+## Readings in Drive (Louis saved them, 2026-12-13)
+DiPiro 13e and Katzung 16e chapter PDFs under `Renal /Readings`. Foye's 9e has no chapter download;
+9e matches by topic: BPH Ch 25, urinary incontinence Ch 28, diuretics Ch 19, CKD-MBD Ch 27; anemia and
+transplant immunosuppressants have no clear 9e chapter (syllabus cites 8e Ch 34 and Ch 15).
 
 ## Restore after a container restart
 Clone this repo and lglouis3-create/exam-drill-kit; re-read the syllabus from Drive by the id above.

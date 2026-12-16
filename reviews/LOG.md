@@ -5,3 +5,8 @@
 - Read the syllabus from Drive; recorded the exam rules, exam schedule and lecture schedule in `CLAUDE.md`.
 - Copied the kit's `template/` and `core/` (e2f7003) into `src/`; filled the course name, namespace, output file and instructors in `course.js`.
 - Not done: no lecture material exists yet, so no questions, no build, no checks run (NOT RUN: `core/run_checks.sh`, nothing to build), Pages not switched on.
+
+## 2026-12-16 — feature picks recorded
+- Louis picked fill-in and matching, calculation practice, the structure viewer, and one folder per exam split by professor (DEENT as reference). Recorded in `CLAUDE.md`; not picked: no-going-back exams.
+- Folder layout and structure viewer exist only as DEENT course copies (kit port queue items 37 and 41); to be built into the kit before they are switched on here.
+- Not done: no lecture material yet, so no build and no checks (NOT RUN).
