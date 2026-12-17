@@ -10,3 +10,7 @@
 - Louis picked fill-in and matching, calculation practice, the structure viewer, and one folder per exam split by professor (DEENT as reference). Recorded in `CLAUDE.md`; not picked: no-going-back exams.
 - Folder layout and structure viewer exist only as DEENT course copies (kit port queue items 37 and 41); to be built into the kit before they are switched on here.
 - Not done: no lecture material yet, so no build and no checks (NOT RUN).
+
+## 2026-12-17 — kit features ready
+- Kit modules `exam-groups` v2 and `structure-atlas` v2 merged into the kit (off by default) on Louis's yes. Nothing switched on in this course yet; that waits for the first Renal slides and the re-check Louis asked for.
+- Checks: NOT RUN in this repo (no course content to build).

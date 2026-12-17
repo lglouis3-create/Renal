@@ -64,6 +64,12 @@ DEENT REPO as a good reference."
 - Louis, 2026-12-16: "when the slides and transcripts come in, evaluate and see if the structure viewer
   and layout is still a good option". So at the first ingest, check both against the Renal decks and
   transcripts before switching either on, and report the result to him.
+- 2026-12-17: both are now kit modules on the kit's `main`, off by default: `exam-groups` v2 (kit merge c97bf05)
+  and `structure-atlas` v2 (kit merge 4915934), on Louis's "Add both". To switch on here (only after the
+  re-check against the first slides): exam-groups needs an `EXAM_GROUPS` data file mapping section ids to
+  lectures; structure-atlas needs `atlas_data.json` run through the module's `gen_atlas.py` (RDKit) into
+  `atlas.js`, each structure checked with `verify_pubchem.py`. Both store settings in the browser, so the
+  first switch-on still shows Louis a /preview/ example first.
 - Both v2-deent features are built into the kit first (skill rule: never copy another course's files by
   hand), then switched on here. Both save a setting in the browser (exam shown, folders open; atlas study
   controls); Louis picked them on 2026-12-16, which is his yes to that storage for this course.
