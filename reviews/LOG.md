@@ -14,3 +14,7 @@
 ## 2026-12-17 — kit features ready
 - Kit modules `exam-groups` v2 and `structure-atlas` v2 merged into the kit (off by default) on Louis's yes. Nothing switched on in this course yet; that waits for the first Renal slides and the re-check Louis asked for.
 - Checks: NOT RUN in this repo (no course content to build).
+
+## 2026-12-18 — drug list tab planned
+- Louis asked for the drug list tab. `tools/make_drug_tables.py` wrote `src/drug_tables.js` from his course drug list (9 tables, 101 rows; one spelling fix he approved: etelcalcetide). Not switched on yet: the site waits on the first slides.
+- Checks: NOT RUN (no site build yet); the data file loads in node (9 tables).

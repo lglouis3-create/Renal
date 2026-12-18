@@ -82,8 +82,19 @@ DEENT REPO as a good reference."
 101 rows (96 distinct generics plus Neutra-Phos), by topic: Fluids and Electrolytes 36, Diuretics 6, BPH 7,
 Erectile Dysfunction 3, Urinary Incontinence 7, Drug-Induced Nephrotoxicity 1, Mineral and Bone Disorders 12,
 Anemia 12, Solid Organ Transplantation 17. Columns: generic, brand, topic, Rx/OTC. Summary in
-/mnt/project-files/.notes/inputs.md. Open checks for Louis: finasteride under Urinary Incontinence and
-fesoterodine under BPH; spelling "etelcalcitide"; ED and nephrotoxicity are not lecture titles in the schedule.
+/mnt/project-files/.notes/inputs.md.
+Louis's answers (2026-12-18): keep finasteride under Urinary Incontinence and fesoterodine under BPH, as the
+professor gave them; the generic is spelled etelcalcetide; ED and nephrotoxicity stay as listed (the list is
+mainly for the drug list tab).
+
+## Drug list tab (Louis, 2026-12-18: "Add the tab"; "Yes add the tab please")
+Kit module `drug-list-tab` v2, data `src/drug_tables.js` (DRUG_TABLES, written by `tools/make_drug_tables.py`
+from the spreadsheet: 9 tables, one per topic, 101 rows; fields generic, brand, rx, topic). Switch on at the
+first build: copy the module into `src/features/drug-list-tab/`, add `drug_tables.js` to `files`, and set
+columns generic/brand/rx, searchFields generic/brand/topic, groups per exam (Exam 1 fluids and electrolytes;
+Exam 2 diuretics, BPH, ED, urinary incontinence, nephrotoxicity; Exam 3 bone disorders, anemia; Exam 4
+transplant; ED and nephrotoxicity placed by guess until the slides show their lectures). Leave `recallFields`
+empty: the tab then stores nothing in the browser.
 
 ## Readings in Drive (Louis saved them, 2026-12-13)
 DiPiro 13e and Katzung 16e chapter PDFs under `Renal /Readings`. Foye's 9e has no chapter download;
