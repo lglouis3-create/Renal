@@ -77,6 +77,14 @@ DEENT REPO as a good reference."
 ## Waiting on Louis
 - The first slide decks and transcripts in the Drive folder (classes start Mon 1/4).
 
+## Course drug list (Drive, added by Louis 2026-12-17)
+`PT+IV+Renal+Drug+List+2027.xlsx` (Drive id 1LKOyIfCW7A3b9d72ZQ1ISQfP-zht5OpH; file author Dr. Helen E. Smith):
+101 rows (96 distinct generics plus Neutra-Phos), by topic: Fluids and Electrolytes 36, Diuretics 6, BPH 7,
+Erectile Dysfunction 3, Urinary Incontinence 7, Drug-Induced Nephrotoxicity 1, Mineral and Bone Disorders 12,
+Anemia 12, Solid Organ Transplantation 17. Columns: generic, brand, topic, Rx/OTC. Summary in
+/mnt/project-files/.notes/inputs.md. Open checks for Louis: finasteride under Urinary Incontinence and
+fesoterodine under BPH; spelling "etelcalcitide"; ED and nephrotoxicity are not lecture titles in the schedule.
+
 ## Readings in Drive (Louis saved them, 2026-12-13)
 DiPiro 13e and Katzung 16e chapter PDFs under `Renal /Readings`. Foye's 9e has no chapter download;
 9e matches by topic: BPH Ch 25, urinary incontinence Ch 28, diuretics Ch 19, CKD-MBD Ch 27; anemia and
