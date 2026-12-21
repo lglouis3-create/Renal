@@ -100,6 +100,13 @@ empty: the tab then stores nothing in the browser.
 DiPiro 13e and Katzung 16e chapter PDFs under `Renal /Readings`. Foye's 9e has no chapter download;
 9e matches by topic: BPH Ch 25, urinary incontinence Ch 28, diuretics Ch 19, CKD-MBD Ch 27; anemia and
 transplant immunosuppressants have no clear 9e chapter (syllabus cites 8e Ch 34 and Ch 15).
+Handoff from the renal-exam-drill channel (2026-12-21): Louis is getting Foye's 8e himself.
+
+## Handoff (2026-12-21)
+Louis sent a catch-up from his renal-exam-drill channel: changes to this repo are made from this
+session from now on; that channel's helper no longer changes the repo.
+- Weekly kit update: Louis chose "Attach Renal", but the Kit updater chat needs him to type it there,
+  so Renal is not attached to the weekly kit update yet.
 
 ## Restore after a container restart
 Clone this repo and lglouis3-create/exam-drill-kit; re-read the syllabus from Drive by the id above.
