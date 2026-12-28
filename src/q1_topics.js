@@ -27,8 +27,7 @@ const TOPICS = [
  {id:'dikd', name:'Drug-induced nephrotoxicity', prof:'Long', open:true,
   cite:'AKI (Tue 1/19) \u2014 AKI_lecture_spring_2027_students.pdf, slides 29\u201341, 59\u201363',
   subs:[
-   {id:'drugs', name:'Mechanisms and nephrotoxic drugs', cite:'slides 29\u201341'},
-   {id:'cin',   name:'Contrast-induced nephropathy',     cite:'slides 59\u201363'}]},
+   {id:'drugs', name:'Nephrotoxic drugs and contrast-induced nephropathy', cite:'slides 29\u201341, 59\u201363'}]},
 ];
 
 const QUESTIONS = [];

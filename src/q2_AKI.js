@@ -535,7 +535,7 @@ QUESTIONS.push(
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 58; Acute Kidney Injury Concept Map.pdf p. 10'},
 
 /* ---- contrast-induced nephropathy (slides 60–63) ---------------------- */
-{id:'aki-c1', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'cin', concept:'aki-cin-prevention',
+{id:'aki-c1', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cin-prevention',
  tags:['case'], source:'slide',
  stem:'A 72-year-old with diabetes and GFR 45 mL/min/1.73 m\u00b2 needs a CT scan with iodinated contrast. Which measure has the most evidence for preventing contrast-induced nephropathy?',
  options:[
@@ -547,7 +547,7 @@ QUESTIONS.push(
  note:'In the DiPiro 13e Ch 68 Table 68-3 text the post-contrast saline duration appears to read 6\u201324 hours (not yet confirmed on the page image); slide 62 gives 6\u201312 hours. An exam written from the lecture keys the slide.',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 61\u201363'},
 
-{id:'aki-c2', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'cin', concept:'aki-cin-hold',
+{id:'aki-c2', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cin-hold',
  tags:['recall'], source:'slide',
  stem:'Before iodinated contrast in a high-risk patient, which medications does Dr. Long\u2019s prevention list say to hold?',
  options:[
@@ -558,7 +558,7 @@ QUESTIONS.push(
  teach:'NSAIDs reduce renal perfusion and diuretics cause dehydration, both of which raise CIN risk, so they are held around the contrast exposure (slide 62).',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 62'},
 
-{id:'aki-c3', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'cin', concept:'aki-cin-mechanism',
+{id:'aki-c3', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cin-mechanism',
  tags:['mechanism'], source:'slide',
  stem:'What are the primary mechanisms of contrast-induced nephropathy?',
  options:[

@@ -763,7 +763,7 @@ const COURSE = {
    the Topics page shows as "What's new" since this browser last marked an
    entry seen, and Settings shows whole. preview: true in a page built with
    `build.py --preview`, which is served at /preview/ beside the live drill. */
-const BUILD = {stamp:"2026-12-27 20:33 CT", built:"2026-12-28T02:33:55Z", questions:49, images:0, changelog:[{"date": "2026-10-02 (set up from the template)", "items": ["Drill created from the exam-drill template: sample questions only, no course content yet."]}], preview:false};
+const BUILD = {stamp:"2026-12-27 20:47 CT", built:"2026-12-28T02:47:12Z", questions:49, images:0, changelog:[{"date": "2026-12-28 (Dr. Long: AKI, first lecture)", "items": ["49 questions on Dr. Long's AKI and drug-induced nephrotoxicity lecture (Exam 2), cited by slide.", "Staging, FENa, FEurea and loop-diuretic conversion calculations with worked steps.", "Matching items for urine output, KDIGO and RIFLE stages, AEIOU and drug-injury types.", "Where DiPiro 13e disagrees with a slide, the question notes both; the slide is keyed.", "Sample questions removed."]}, {"date": "2026-10-02 (set up from the template)", "items": ["Drill created from the exam-drill template: sample questions only, no course content yet."]}], preview:false};
 const IMAGES = {};
 /* Atlas of drawn structures. This course has none: the stub keeps the engine
    happy and COURSE.atlas:false hides the tab. See the PHAR 4342 repo's atlas.js
@@ -902,17 +902,19 @@ const DIA_NAMES = {};
    Dr. Long’s AKI questions are in q2_AKI.js; every cite names the deck and slide.
    ========================================================================== */
 const TOPICS = [
- {id:'aki', name:'Acute kidney injury and drug-induced nephrotoxicity', prof:'Long', open:true,
+ {id:'aki', name:'Acute kidney injury', prof:'Long', open:true,
   cite:'AKI (Tue 1/19) \u2014 AKI_lecture_spring_2027_students.pdf',
   subs:[
    {id:'markers',   name:'Markers of kidney function',          cite:'slides 3\u20138'},
    {id:'stage',     name:'Definition and staging (KDIGO, RIFLE)', cite:'slides 9\u201312'},
    {id:'etiology',  name:'Prerenal, intrinsic and postrenal AKI', cite:'slides 13\u201325'},
    {id:'labs',      name:'Urinalysis, FENa and FEurea',          cite:'slides 26\u201328'},
-   {id:'drugs',     name:'Drug-induced nephrotoxicity',          cite:'slides 29\u201341'},
    {id:'treat',     name:'Prevention, supportive care, dialysis', cite:'slides 42\u201350, 64\u201368'},
-   {id:'diuretics', name:'Volume overload and loop diuretics',   cite:'slides 51\u201358'},
-   {id:'cin',       name:'Contrast-induced nephropathy',         cite:'slides 59\u201363'}]},
+   {id:'diuretics', name:'Volume overload and loop diuretics',   cite:'slides 51\u201358'}]},
+ {id:'dikd', name:'Drug-induced nephrotoxicity', prof:'Long', open:true,
+  cite:'AKI (Tue 1/19) \u2014 AKI_lecture_spring_2027_students.pdf, slides 29\u201341, 59\u201363',
+  subs:[
+   {id:'drugs', name:'Nephrotoxic drugs and contrast-induced nephropathy', cite:'slides 29\u201341, 59\u201363'}]},
 ];
 
 const QUESTIONS = [];
@@ -1082,9 +1084,7 @@ QUESTIONS.push(
  pairs:[
   {l:'Hemorrhage', r:'Prerenal', why:'Slide 17: hemorrhage is a cause of volume depletion, a prerenal cause.'},
   {l:'Aminoglycoside therapy', r:'Intrinsic', why:'Slide 22: aminoglycosides cause drug-induced ATN, a type of intrinsic AKI.'},
-  {l:'Benign prostatic hypertrophy', r:'Postrenal', why:'Slide 24: BPH obstructs the urinary system, a postrenal cause.'},
-  {l:'Heart failure', r:'Prerenal', why:'Slide 17: heart failure lowers effective blood volume, a prerenal cause.'},
-  {l:'Nephrolithiasis', r:'Postrenal', why:'Slides 24\u201325: kidney stones obstruct urine flow, a postrenal cause.'}],
+  {l:'Benign prostatic hypertrophy', r:'Postrenal', why:'Slide 24: BPH obstructs the urinary system, a postrenal cause.'}],
  teach:'Prerenal causes lower kidney perfusion (volume depletion, low effective blood volume, arterial stenosis, ineffective autoregulation); intrinsic causes damage the kidney itself (ATN, AIN); postrenal causes obstruct urine flow (slides 14\u201325).',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 17, 22, 24'},
 
@@ -1191,7 +1191,7 @@ QUESTIONS.push(
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 27'},
 
 /* ---- drug-induced nephrotoxicity (slides 30–41) ----------------------- */
-{id:'aki-n1', type:'match', skill:'tell', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-dikd-mechanism',
+{id:'aki-n1', type:'match', skill:'tell', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-dikd-mechanism',
  tags:['matching'], source:'slide',
  stem:'Match each drug to the type of kidney injury Dr. Long\u2019s charts place it under.',
  left:'Drug', right:'Type of injury',
@@ -1204,7 +1204,7 @@ QUESTIONS.push(
  teach:'The slide 32 charts sort drug-induced kidney disease by mechanism: hemodynamic, tubular epithelial damage (ATN, osmotic nephrosis), tubulointerstitial (AIN), obstructive, and vascular. One drug can sit in more than one row; NSAIDs also cause AIN.',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 32'},
 
-{id:'aki-n2', type:'match', skill:'tell', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-atn-onset',
+{id:'aki-n2', type:'match', skill:'tell', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-atn-onset',
  tags:['matching'], source:'slide',
  stem:'Match each drug to when its nephrotoxicity typically appears.',
  left:'Drug', right:'Onset',
@@ -1216,7 +1216,7 @@ QUESTIONS.push(
  teach:'The ATN drugs differ in onset: cisplatin 3\u20134 days, vancomycin 4\u20138 days, aminoglycosides 5\u201310 days, amphotericin B days to weeks (slides 35\u201338). Drug-induced AIN comes 1\u20132 weeks after exposure (slide 39).',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 35\u201338'},
 
-{id:'aki-n3', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-electrolytes-amphob-cis',
+{id:'aki-n3', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-electrolytes-amphob-cis',
  tags:['recall'], source:'slide',
  stem:'Which pair of nephrotoxic drugs is associated with low magnesium, calcium and potassium?',
  options:[
@@ -1227,7 +1227,7 @@ QUESTIONS.push(
  teach:'Amphotericin B and cisplatin both waste magnesium, calcium and potassium, and both preventions include correcting electrolyte abnormalities and 0.9% NaCl hydration (slides 36\u201337).',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 36\u201337'},
 
-{id:'aki-n4', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-aminoglycoside-prevention', multi:true,
+{id:'aki-n4', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-aminoglycoside-prevention', multi:true,
  tags:['list'], source:'slide',
  stem:'A patient must receive gentamicin. Which measures lower the risk of aminoglycoside nephrotoxicity? Select all that apply.',
  options:[
@@ -1239,7 +1239,7 @@ QUESTIONS.push(
  teach:'Aminoglycoside toxicity grows with cumulative dose, prolonged therapy and high blood concentrations, so prevention limits each: shortest course, TDM-based dosing, extended-interval dosing (slide 35).',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 35'},
 
-{id:'aki-n5', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-amphob-prevention',
+{id:'aki-n5', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-amphob-prevention',
  tags:['case'], source:'slide',
  stem:'A patient with hypokalemia needs amphotericin B. Which plan lowers the risk of nephrotoxicity?',
  options:[
@@ -1250,7 +1250,7 @@ QUESTIONS.push(
  teach:'Amphotericin B risk rises with hypokalemia, large and cumulative doses, short infusion times and the conventional formulation. The slide 36 prevention is a lipid formulation (L-AMB, ABCD, ABLC), electrolyte correction and saline hydration.',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 36'},
 
-{id:'aki-n6', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-cisplatin-prevention',
+{id:'aki-n6', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cisplatin-prevention',
  tags:['recall'], source:'slide',
  stem:'Which alternative does the cisplatin slide name for lowering the risk of platinum nephrotoxicity?',
  options:[
@@ -1263,7 +1263,7 @@ QUESTIONS.push(
  note:'DiPiro 13e Ch 68 (p. 16) gives cisplatin hydration at 100\u2013250 mL/hr to keep urine flow at 3\u20134 L/day, and calls amifostine an organic thiophosphate; slide 37 gives UO 100\u2013150 mL/hr and an inorganic phosphate. An exam written from the lecture keys the slide.',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 37'},
 
-{id:'aki-n7', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-vanco-risk', multi:true,
+{id:'aki-n7', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-vanco-risk', multi:true,
  tags:['list'], source:'slide',
  stem:'Which are drug-related risk factors for vancomycin nephrotoxicity? Select all that apply.',
  options:[
@@ -1275,7 +1275,7 @@ QUESTIONS.push(
  teach:'Slide 38 splits vancomycin risk into patient-related (obesity, severity of illness) and drug-related (loading dose, high AUC, high trough, duration), and prevents it with weight- and renal-function-based dosing and TDM.',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 38'},
 
-{id:'aki-n8', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-ain-case',
+{id:'aki-n8', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-ain-case',
  tags:['case'], source:'slide',
  stem:'Ten days after starting a cephalosporin, a patient develops unexplained AKI with fever, rash and eosinophilia. What is the first step in treatment?',
  options:[
@@ -1287,7 +1287,7 @@ QUESTIONS.push(
  note:'DiPiro 13e Ch 68 (p. 36) says corticosteroids may be beneficial if started soon after diagnosis; slide 40 calls them controversial. An exam written from the lecture keys the slide.',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 39\u201340'},
 
-{id:'aki-n9', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-ain-diagnosis',
+{id:'aki-n9', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-ain-diagnosis',
  tags:['recall'], source:'slide',
  stem:'How is a definitive diagnosis of drug-induced AIN made?',
  options:[
@@ -1298,7 +1298,7 @@ QUESTIONS.push(
  teach:'AIN is suspected with recent drug exposure and unexplained AKI, and the antibiotic triad supports it, but only a kidney biopsy confirms it (slide 39).',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 39'},
 
-{id:'aki-n10', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'drugs', concept:'aki-osmotic-nephrosis',
+{id:'aki-n10', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-osmotic-nephrosis',
  tags:['recall'], source:'slide',
  stem:'Which agent causes kidney injury by osmotic nephrosis?',
  options:[
@@ -1355,7 +1355,7 @@ QUESTIONS.push(
 
 {id:'aki-p5', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'treat', concept:'aki-dialyzable', multi:true,
  tags:['list'], source:'slide',
- stem:'Which ingestions are listed as dialyzable indications for acute hemodialysis? Select all that apply.',
+ stem:'Which toxic ingestions are dialyzable indications for acute hemodialysis? Select all that apply.',
  options:[
   {t:'Lithium', correct:true, why:'Slide 49 footnote: salicylates, lithium, methanol, ethylene glycol, theophylline, phenobarbital.'},
   {t:'Salicylates', correct:true, why:'Slide 49 footnote.'},
@@ -1456,7 +1456,7 @@ QUESTIONS.push(
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 58; Acute Kidney Injury Concept Map.pdf p. 10'},
 
 /* ---- contrast-induced nephropathy (slides 60–63) ---------------------- */
-{id:'aki-c1', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'cin', concept:'aki-cin-prevention',
+{id:'aki-c1', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cin-prevention',
  tags:['case'], source:'slide',
  stem:'A 72-year-old with diabetes and GFR 45 mL/min/1.73 m\u00b2 needs a CT scan with iodinated contrast. Which measure has the most evidence for preventing contrast-induced nephropathy?',
  options:[
@@ -1468,7 +1468,7 @@ QUESTIONS.push(
  note:'In the DiPiro 13e Ch 68 Table 68-3 text the post-contrast saline duration appears to read 6\u201324 hours (not yet confirmed on the page image); slide 62 gives 6\u201312 hours. An exam written from the lecture keys the slide.',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 61\u201363'},
 
-{id:'aki-c2', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'cin', concept:'aki-cin-hold',
+{id:'aki-c2', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cin-hold',
  tags:['recall'], source:'slide',
  stem:'Before iodinated contrast in a high-risk patient, which medications does Dr. Long\u2019s prevention list say to hold?',
  options:[
@@ -1479,7 +1479,7 @@ QUESTIONS.push(
  teach:'NSAIDs reduce renal perfusion and diuretics cause dehydration, both of which raise CIN risk, so they are held around the contrast exposure (slide 62).',
  cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 62'},
 
-{id:'aki-c3', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'cin', concept:'aki-cin-mechanism',
+{id:'aki-c3', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cin-mechanism',
  tags:['mechanism'], source:'slide',
  stem:'What are the primary mechanisms of contrast-induced nephropathy?',
  options:[
