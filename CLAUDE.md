@@ -74,6 +74,36 @@ DEENT REPO as a good reference."
   hand), then switched on here. Both save a setting in the browser (exam shown, folders open; atlas study
   controls); Louis picked them on 2026-12-16, which is his yes to that storage for this course.
 
+## Question distribution (Louis shared 2026-12-28)
+Source: "Renal_Assessment_Question_Distribution_2027_students.pdf" (2 pages), uploaded by Louis in this
+session; not yet found in the Drive folder. Not committed here (public repo); figures copied below.
+Section = new material; cum = earlier material. Format "prof topic: hours / questions".
+
+Exam 1 (40): Beck fluids & electrolytes 7 / 28; Beck acid-base 3 / 12. Total 10 h / 40.
+Exam 2 (60 = 54 section + 6 cum): Smith BPH & UI 1.5 / 6; Smith diuretics 1.5 / 6; Yendapally BPH & UI
+  1.5 / 6; Yendapally diuretics 1.5 / 6; Long AKI & drug-induced nephrotoxicity 3 / 13; Beck BPH & UI 2 / 9;
+  Beck intro to CKD & renal dosing 2 / 8. Cum: Beck fluids & electrolytes 4, Beck acid-base 2.
+Exam 3 (60 = 48 + 12): Smith CKD-MBD 1.5 / 6; Smith anemia of CKD 1.5 / 6; Yendapally CKD-MBD 1.5 / 6;
+  Yendapally anemia 1.5 / 6; Beck CKD-MBD 3 / 12; Beck anemia 3 / 12. Cum: Smith BPH & UI 1, Smith
+  diuretics 1, Yendapally BPH & UI 1, Yendapally diuretics 1, Long AKI 3, Beck F&E 2, Beck acid-base 1,
+  Beck BPH & UI 1, Beck intro CKD & renal dosing 1.
+Exam 4 (60 = 48 + 12): Smith transplant 1.5 / 6; Yendapally transplant 1.5 / 6; Long medications in
+  dialysis 3 / 12; Long solid organ transplant 6 / 24. Cum (some cells shared across two topics):
+  Smith BPH&UI+diuretics 1, Smith MBD+anemia 1, Yendapally BPH&UI+diuretics 1, Yendapally MBD+anemia 1,
+  Long AKI 2, Beck F&E+acid-base 1, Beck BPH&UI+intro CKD 1, Beck MBD 2, Beck anemia 2.
+Prep quizzes: E1 Beck 10 (total 10); E2 Smith 3, Yendapally 3, Long 4, Beck 5 (15); E3 Smith 5,
+  Yendapally 5, Long 1, Beck 9 (20); E4 Smith 3, Yendapally 3, Long 12, Beck 2 (20).
+Arithmetic checked 2026-12-28: every row sum matches its printed total except Exam 4 lecture hours, where
+  the rows sum to 12 (1.5+1.5+3+6) and the PDF prints 11. Section questions run 4 per lecture hour
+  except Long AKI (3 h / 13) and Beck BPH & UI (2 h / 9).
+Conflicts with the syllabus (not resolved; ask Louis if it matters):
+- Anemia of CKD: syllabus class outline gives Thu 1/28 to Jahnke/Long; this PDF gives Beck 3 h / 12 and
+  no Long or Jahnke row on Exam 3.
+- Drug-induced nephrotoxicity is Long's, Exam 2 (this PDF), so the drug list tab places it under Exam 2.
+  Erectile dysfunction has no row here; it stays under Exam 2 by guess (BPH & UI lectures).
+Use: practice exams mirror these counts per professor and topic (core `exams[].parts`), and the
+  exam-groups folders split by the same professor rows.
+
 ## Waiting on Louis
 - The first slide decks and transcripts in the Drive folder (classes start Mon 1/4).
 
