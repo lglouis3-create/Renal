@@ -76,7 +76,7 @@ DEENT REPO as a good reference."
 
 ## Question distribution (Louis shared 2026-12-28)
 Source: "Renal_Assessment_Question_Distribution_2027_students.pdf" (2 pages), uploaded by Louis in this
-session; not yet found in the Drive folder. Not committed here (public repo); figures copied below.
+session; whether Drive has a copy was not checked. Not committed here (public repo); figures copied below.
 Section = new material; cum = earlier material. Format "prof topic: hours / questions".
 
 Exam 1 (40): Beck fluids & electrolytes 7 / 28; Beck acid-base 3 / 12. Total 10 h / 40.
