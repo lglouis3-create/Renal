@@ -1,0 +1,571 @@
+/* Dr. Long — Acute kidney injury and drug-induced nephrotoxicity (Tue 1/19), Exam 2.
+   Source: the student deck AKI_lecture_spring_2027_students.pdf (69 slides, posted on Canvas)
+   and Dr. Long's "Acute Kidney Injury Concept Map.pdf" (Canvas study tool, 12 pages).
+   34 slides carry fill-in blanks completed in class; no question here keys a word that only
+   a blank holds. Those wait for the lecture transcript or Louis's filled-in slides. */
+QUESTIONS.push(
+
+/* ---- markers of renal function (slides 4–8) --------------------------- */
+{id:'aki-m1', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'markers', concept:'aki-scr-muscle',
+ tags:['recall'], source:'slide',
+ stem:'Two patients have the same kidney function. One is a muscular 25-year-old man and the other a frail 85-year-old woman. Which statement about their serum creatinine (SCr) is correct?',
+ options:[
+  {t:'The man is expected to have the higher SCr', correct:true, why:'Creatinine comes from creatine phosphate in muscle, so SCr depends on muscle mass; more muscle gives a higher SCr at the same kidney function (slide 5).'},
+  {t:'Both are expected to have the same SCr', correct:false, why:'Equal kidney function does not give equal SCr, because creatinine production depends on muscle mass (slide 5).'},
+  {t:'The woman is expected to have the higher SCr', correct:false, why:'This reverses the muscle-mass relation on slide 5: less muscle produces less creatinine.'},
+  {t:'SCr cannot be measured in either patient', correct:false, why:'SCr is the blood concentration of creatinine and is used to determine kidney function in any patient (slide 4).'}],
+ teach:'Creatinine is produced at a relatively constant rate from muscle, freely filtered and not reabsorbed, so SCr tracks kidney function. Because production depends on muscle mass, a single value is read against the patient\u2019s own baseline and trend (slides 4\u20135).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 4\u20135'},
+
+{id:'aki-m2', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'markers', concept:'aki-scr-filtration',
+ tags:['recall'], source:'slide',
+ stem:'Which property of creatinine makes serum creatinine usable as a marker of kidney function?',
+ options:[
+  {t:'It is freely filtered and not reabsorbed', correct:true, why:'Slide 4: creatinine is freely filtered via the kidney and not reabsorbed, so its blood level reflects filtration.'},
+  {t:'It is fully reabsorbed in the proximal tubule', correct:false, why:'Slide 4 states the opposite: creatinine is not reabsorbed.'},
+  {t:'Its production rises when kidney function falls', correct:false, why:'Slide 4: creatinine is produced at a relatively constant rate; SCr rises because less is cleared, not because more is made.'},
+  {t:'It is produced by the liver from urea', correct:false, why:'Creatinine is a breakdown product of creatine phosphate in muscle (slide 5); urea is a different waste product (slide 8).'}],
+ teach:'A filtration marker needs a steady production rate and handling by filtration alone. Creatinine meets both, which is why a rise in SCr signals a fall in filtration (slide 4).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 4'},
+
+{id:'aki-m3', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'markers', concept:'aki-scr-lag',
+ tags:['case'], source:'slide',
+ stem:'A patient receives a nephrotoxic dose on Monday morning, and the kidney injury begins that day. When is serum creatinine expected to start rising?',
+ options:[
+  {t:'About 1\u20132 days after the injury', correct:true, why:'Slide 6: there is a lag of about 1\u20132 days from the time of kidney injury to the rise in SCr, while GFR drops at the insult.'},
+  {t:'Within minutes of the injury', correct:false, why:'On slide 6 GFR drops at the insult, but SCr climbs gradually afterwards; it does not move within minutes.'},
+  {t:'About 2 weeks after the injury', correct:false, why:'Two weeks is far longer than the ~1\u20132 day lag on slide 6 (1\u20132 weeks is the onset of drug-induced AIN, slide 39).'},
+  {t:'Only after the kidney function has recovered', correct:false, why:'SCr rises while function is reduced (slide 6), and the rise is what flags the injury.'}],
+ teach:'GFR falls at the moment of injury, but creatinine accumulates in the blood over time, so SCr lags the injury by about 1\u20132 days. Urine output changes earlier (concept map p. 2), which is one reason both markers are followed (slides 6\u20137).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 6'},
+
+{id:'aki-m4', type:'match', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'markers', concept:'aki-uo-categories',
+ tags:['matching'], source:'slide',
+ stem:'Match each daily urine output to its category.',
+ left:'Urine output', right:'Category',
+ pairs:[
+  {l:'More than 500 mL/day', r:'Non-oliguria', why:'Slide 7: non-oliguria is UO >500 mL/day.'},
+  {l:'Less than 500 mL/day', r:'Oliguria', why:'Slide 7: oliguria is UO <500 mL/day.'},
+  {l:'Less than 50\u2013100 mL/day', r:'Anuria', why:'Slide 7: anuria is UO <50\u2013100 mL/day.'}],
+ teach:'The three categories are set by daily volume: above 500 mL/day, below 500 mL/day, and below 50\u2013100 mL/day (slide 7; concept map p. 2).',
+ note:'DiPiro 13e Ch 64 (p. 4\u20135) defines anuria as <50 mL/day; slide 7 gives <50\u2013100 mL/day. An exam written from the lecture keys the slide.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 7'},
+
+{id:'aki-m5', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'markers', concept:'aki-normal-uo',
+ tags:['recall'], source:'slide',
+ stem:'What is the normal urine output in an adult, by body weight?',
+ options:[
+  {t:'About 0.5\u20131 mL/kg/hr', correct:true, why:'Dr. Long\u2019s concept map (p. 2) gives normal UO as ~0.5\u20131 mL/kg/hr; slide 7 adds that it varies with volume status.'},
+  {t:'About 0.1\u20130.2 mL/kg/hr', correct:false, why:'This is below the 0.3 mL/kg/hr cut-off that defines stage 3 by urine output (slide 12), far from normal.'},
+  {t:'About 5\u201310 mL/kg/hr', correct:false, why:'Ten times the normal range on the concept map (p. 2).'},
+  {t:'About 500 mL/kg/hr', correct:false, why:'500 is the daily volume in mL that separates oliguria from non-oliguria (slide 7), not a per-kilogram hourly rate.'}],
+ teach:'Normal output is about 0.5\u20131 mL/kg/hr and varies with volume status. The KDIGO criteria are written in the same units: below 0.5 mL/kg/hr for hours defines AKI (slides 7, 10; concept map p. 2).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 7; Acute Kidney Injury Concept Map.pdf p. 2'},
+
+{id:'aki-m6', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'markers', concept:'aki-impairment-pattern',
+ tags:['recall'], source:'slide',
+ stem:'Which pattern of laboratory changes indicates renal impairment?',
+ options:[
+  {t:'\u2191 SCr, \u2193 urine output, \u2193 GFR/CrCl, \u2191 BUN', correct:true, why:'Slide 8: renal impairment = \u2191SCr, \u2193UO, \u2193GFR/CrCl, and BUN is also increased.'},
+  {t:'\u2193 SCr, \u2191 urine output, \u2191 GFR/CrCl, \u2193 BUN', correct:false, why:'Every direction is reversed from slide 8.'},
+  {t:'\u2191 SCr, \u2191 urine output, \u2191 GFR/CrCl, \u2191 BUN', correct:false, why:'A failing kidney filters less and makes less urine; GFR and UO fall (slide 8).'},
+  {t:'\u2191 SCr, \u2193 urine output, \u2193 GFR/CrCl, \u2193 BUN', correct:false, why:'BUN rises with SCr in renal impairment (slide 8), because the kidney retains it.'}],
+ teach:'When filtration falls, the filtered wastes (creatinine, urea) build up in the blood and less urine is made, so SCr and BUN go up while UO and GFR/CrCl go down (slide 8).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 8'},
+
+/* ---- definition and staging (slides 10–12) ---------------------------- */
+{id:'aki-d1', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'stage', concept:'aki-kdigo-definition', multi:true,
+ tags:['list'], source:'slide',
+ stem:'Which findings meet the KDIGO definition of AKI? Select all that apply.',
+ options:[
+  {t:'SCr rises by 0.4 mg/dL within 48 hours', correct:true, why:'Slide 10: an SCr rise of \u22650.3 mg/dL within 48 hours defines AKI; 0.4 mg/dL meets it.'},
+  {t:'SCr rises to 1.6 times baseline within 7 days', correct:true, why:'Slide 10: SCr \u22651.5 times baseline within 7 days defines AKI.'},
+  {t:'Urine output of 0.3 mL/kg/hr for 8 hours', correct:true, why:'Slide 10: urine volume <0.5 mL/kg/hr for 6 hours defines AKI; 0.3 mL/kg/hr for 8 hours meets it.'},
+  {t:'SCr rises by 0.2 mg/dL within 48 hours', correct:false, why:'Below the 0.3 mg/dL threshold on slide 10.'},
+  {t:'SCr rises to 1.2 times baseline within 7 days', correct:false, why:'Below the 1.5 times baseline threshold on slide 10.'}],
+ teach:'KDIGO defines AKI by any one of three criteria: SCr up by at least 0.3 mg/dL within 48 hours, SCr at least 1.5 times baseline within 7 days, or urine volume below 0.5 mL/kg/hr for 6 hours (slide 10).',
+ note:'Slide 10 gives the urine criterion as 6 hours; the concept map (p. 2) writes "6\u201312 hours". The 8-hour option meets both.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 10'},
+
+{id:'aki-d2', type:'numeric', skill:'calc', prof:'Long', tier:'new', topic:'aki', sub:'stage', concept:'aki-times-baseline',
+ tags:['calculation'], source:'slide',
+ stem:'A patient\u2019s baseline SCr is 0.8 mg/dL. Three days after surgery it is 2.0 mg/dL. How many times baseline is the current SCr?',
+ units:'x baseline', answer:2.5, tol:0.05,
+ steps:[
+  {k:'setup', t:'Times baseline = current SCr \u00f7 baseline SCr', why:'The relation on Dr. Long\u2019s concept map (p. 3).'},
+  {k:'unit', t:'2.0 mg/dL \u00f7 0.8 mg/dL', why:'mg/dL cancels, leaving a pure multiple of baseline.'},
+  {k:'algebra', t:'= 2.5 times baseline', why:'2.0 \u00f7 0.8 = 2.5 exactly; nothing to round.'}],
+ teach:'Staging by SCr compares the current value with the baseline as a multiple. 2.5 times baseline falls in the 2.0\u20132.9 band, which is stage 2 (slide 12; concept map p. 3).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 12; Acute Kidney Injury Concept Map.pdf p. 3'},
+
+{id:'aki-d3', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'stage', concept:'aki-kdigo-stage-scr',
+ tags:['case'], source:'slide',
+ stem:'A patient\u2019s baseline SCr is 0.8 mg/dL and it is now 2.0 mg/dL. Urine output has stayed above 0.5 mL/kg/hr. What is the KDIGO stage?',
+ options:[
+  {t:'Stage 2', correct:true, why:'2.0 \u00f7 0.8 = 2.5 times baseline, inside the 2.0\u20132.9 times baseline band for stage 2 (slide 12).'},
+  {t:'Stage 1', correct:false, why:'Stage 1 is 1.5\u20131.9 times baseline (slide 12); 2.5 times is above it.'},
+  {t:'Stage 3', correct:false, why:'Stage 3 needs 3.0 times baseline, SCr >4 mg/dL or RRT (slide 12); none applies.'},
+  {t:'No AKI', correct:false, why:'2.5 times baseline exceeds the 1.5 times threshold that defines AKI (slide 10).'}],
+ teach:'Divide current by baseline SCr, then place the multiple in its band: 1.5\u20131.9 is stage 1, 2.0\u20132.9 stage 2, 3.0 or more stage 3 (slide 12).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 12'},
+
+{id:'aki-d4', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'stage', concept:'aki-kdigo-stage3',
+ tags:['case'], source:'slide',
+ stem:'Which finding alone places a patient in KDIGO stage 3?',
+ options:[
+  {t:'Initiation of renal replacement therapy', correct:true, why:'Slide 12, KDIGO column for stage 3: 3.0 times baseline, OR >4 mg/dL, OR initiation of RRT.'},
+  {t:'SCr rise of 0.3 mg/dL in 48 hours', correct:false, why:'A rise of \u22650.3 mg/dL is a stage 1 criterion (slide 12).'},
+  {t:'Urine output <0.5 mL/kg/hr for 8 hours', correct:false, why:'<0.5 mL/kg/hr for 6\u201312 hours is the stage 1 urine criterion (slide 12).'},
+  {t:'SCr 2.2 times baseline', correct:false, why:'2.0\u20132.9 times baseline is stage 2 (slide 12).'}],
+ teach:'Stage 3 is reached by any of: SCr 3.0 times baseline, SCr >4 mg/dL, starting RRT, urine output <0.3 mL/kg/hr for >24 hours, or anuria for >12 hours (slide 12).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 12'},
+
+{id:'aki-d5', type:'match', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'stage', concept:'aki-uo-staging',
+ tags:['matching'], source:'slide',
+ stem:'Match each urine output finding to its KDIGO stage.',
+ left:'Urine output', right:'Stage',
+ pairs:[
+  {l:'<0.5 mL/kg/hr for 6\u201312 hours', r:'Stage 1', why:'Slide 12, stage 1 urine output.'},
+  {l:'<0.5 mL/kg/hr for >12 hours', r:'Stage 2', why:'Slide 12, stage 2 urine output.'},
+  {l:'<0.3 mL/kg/hr for >24 hours', r:'Stage 3', why:'Slide 12, stage 3 urine output (anuria for >12 hours is also stage 3).'}],
+ teach:'The urine output column moves from <0.5 mL/kg/hr for 6\u201312 hours (stage 1) to the same rate for over 12 hours (stage 2), then <0.3 mL/kg/hr for over 24 hours or anuria for over 12 hours (stage 3) (slide 12).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 12'},
+
+{id:'aki-d6', type:'match', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'stage', concept:'aki-rifle',
+ tags:['matching'], source:'slide',
+ stem:'Match each RIFLE category to its criterion.',
+ left:'RIFLE category', right:'Criterion',
+ pairs:[
+  {l:'Risk', r:'SCr 1.5\u20131.9 times baseline or GFR \u2193 25\u201349%', why:'Slide 11, (R) RISK.'},
+  {l:'Injury', r:'SCr 2.0\u20132.9 times baseline or GFR \u2193 50\u201374%', why:'Slide 11, (I) INJURY.'},
+  {l:'Failure', r:'SCr >3.0 times baseline or GFR \u2193 >75%', why:'Slide 11, (F) FAILURE.'},
+  {l:'Loss', r:'Complete loss of kidney function >4 weeks', why:'Slide 11, (L) LOSS.'},
+  {l:'End-stage renal disease', r:'Loss of kidney function >3 months', why:'Slide 11, (E) ESRD (>3 months).'}],
+ teach:'RIFLE grades severity by SCr multiple or fall in GFR (Risk, Injury, Failure) and then by duration of complete loss (Loss >4 weeks, ESRD >3 months). KDIGO stages 1\u20133 line up with R, I and F (slides 11\u201312).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 11'},
+
+/* ---- etiology (slides 14–25) ------------------------------------------ */
+{id:'aki-e1', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'etiology', concept:'aki-prerenal-common',
+ tags:['recall'], source:'slide',
+ stem:'Which type of AKI is the most common?',
+ options:[
+  {t:'Prerenal', correct:true, why:'Slide 16 labels prerenal AKI the most common form of AKI.'},
+  {t:'Intrinsic, acute tubular necrosis', correct:false, why:'ATN is the most common type of intrinsic AKI (~85%, slide 22), not of AKI overall.'},
+  {t:'Postrenal', correct:false, why:'Postrenal AKI is obstruction within the urinary system (slide 24); the slides do not call it the most common.'},
+  {t:'Intrinsic, glomerulonephritis', correct:false, why:'Glomerulonephritis is about 5% of intrinsic AKI and FYI only (slide 23).'}],
+ teach:'Prerenal AKI, a perfusion problem, is the most common form. Within intrinsic AKI, ATN (~85%) outnumbers AIN (~10%) and glomerulonephritis (~5%) (slides 16, 22\u201323).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 16'},
+
+{id:'aki-e2', type:'match', skill:'tell', prof:'Long', tier:'new', topic:'aki', sub:'etiology', concept:'aki-etiology-causes',
+ tags:['matching'], source:'slide',
+ stem:'Match each cause to the type of AKI it produces.',
+ left:'Cause', right:'Type of AKI',
+ pairs:[
+  {l:'Hemorrhage', r:'Prerenal', why:'Slide 17: hemorrhage is a cause of volume depletion, a prerenal cause.'},
+  {l:'Aminoglycoside therapy', r:'Intrinsic', why:'Slide 22: aminoglycosides cause drug-induced ATN, a type of intrinsic AKI.'},
+  {l:'Benign prostatic hypertrophy', r:'Postrenal', why:'Slide 24: BPH obstructs the urinary system, a postrenal cause.'}],
+ teach:'Prerenal causes lower kidney perfusion (volume depletion, low effective blood volume, arterial stenosis, ineffective autoregulation); intrinsic causes damage the kidney itself (ATN, AIN); postrenal causes obstruct urine flow (slides 14\u201325).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 17, 22, 24'},
+
+{id:'aki-e3', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'etiology', concept:'aki-autoregulation',
+ tags:['mechanism'], source:'slide',
+ stem:'During mild renal hypoperfusion, which pair of changes maintains GFR?',
+ options:[
+  {t:'Afferent arteriole dilation and efferent arteriole constriction', correct:true, why:'Slide 19: autoregulation works by afferent dilation (nitric oxide, vasodilatory prostaglandins) and efferent constriction (angiotensin II).'},
+  {t:'Afferent arteriole constriction and efferent arteriole dilation', correct:false, why:'Both directions are reversed; this pair would lower glomerular pressure and GFR (slide 19).'},
+  {t:'Dilation of both arterioles', correct:false, why:'Efferent dilation lets pressure out of the glomerulus; slide 19 has the efferent arteriole constricting.'},
+  {t:'Constriction of both arterioles', correct:false, why:'Afferent constriction cuts inflow; slide 19 has the afferent arteriole dilating.'}],
+ teach:'GFR depends on pressure inside the glomerulus (slide 18). Dilating the afferent arteriole brings more blood in and constricting the efferent arteriole keeps it in, which holds glomerular pressure and GFR when perfusion falls mildly (slide 19).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 18\u201319'},
+
+{id:'aki-e4', skill:'tell', prof:'Long', tier:'new', topic:'aki', sub:'etiology', concept:'aki-nsaid-acei-mech',
+ tags:['mechanism'], source:'slide',
+ stem:'How does an ACE inhibitor or ARB cause AKI in a volume-depleted patient?',
+ options:[
+  {t:'It blocks angiotensin II\u2013mediated efferent constriction', correct:true, why:'Slide 19: efferent constriction is mediated by angiotensin II; slide 20 shows ACEIs/ARBs lowering renal perfusion by blocking it (concept map p. 4: "ACEI/ARB \u2192 \u2193 efferent constriction").'},
+  {t:'It blocks prostaglandin-mediated afferent dilation', correct:false, why:'That is the NSAID mechanism: afferent dilation depends on vasodilatory prostaglandins (slide 19; concept map p. 4).'},
+  {t:'It causes direct toxicity to tubular cells', correct:false, why:'Direct tubular toxicity is ATN (slide 22); ACEIs/ARBs act through hemodynamics, listed under hemodynamically mediated injury (slide 32).'},
+  {t:'It obstructs urine flow by forming crystals', correct:false, why:'Crystal obstruction is a postrenal mechanism of acyclovir and indinavir (slide 24).'}],
+ teach:'NSAIDs remove afferent dilation and ACEIs/ARBs remove efferent constriction. Either takes away one half of autoregulation, so in hypovolemia glomerular pressure and GFR fall, a prerenal (\u201cfunctional\u201d) AKI (slides 16, 19\u201320; concept map p. 4).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 19\u201320; Acute Kidney Injury Concept Map.pdf p. 4'},
+
+{id:'aki-e5', skill:'tell', prof:'Long', tier:'new', topic:'aki', sub:'etiology', concept:'aki-atn-vs-ain', multi:true,
+ tags:['list'], source:'slide',
+ stem:'Which statements describe acute interstitial nephritis (AIN) rather than acute tubular necrosis (ATN)? Select all that apply.',
+ options:[
+  {t:'Develops about 1\u20132 weeks after exposure', correct:true, why:'Slide 22 (and slide 39): AIN appears 1\u20132 weeks post-exposure.'},
+  {t:'Antibiotic-related cases may bring fever, rash and eosinophilia', correct:true, why:'Slide 22 lists fever, rash, arthralgia and eosinophilia for antibiotic-related AIN; slide 39 calls fever, rash and eosinophilia the triad.'},
+  {t:'Accounts for about 85% of intrinsic AKI', correct:false, why:'About 85% is ATN; AIN is about 10% (slide 22).'},
+  {t:'Caused by direct toxicity to the renal tubules', correct:false, why:'Direct tubular toxicity defines ATN (slide 22); AIN is inflammation of the renal interstitium (concept map p. 5).'},
+  {t:'Classically caused by aminoglycosides and cisplatin', correct:false, why:'Aminoglycosides and cisplatin are drug causes of ATN (slide 22).'}],
+ teach:'ATN (~85% of intrinsic AKI) is direct tubular toxicity from drugs such as aminoglycosides, amphotericin B, cisplatin, foscarnet, contrast and vancomycin. AIN (~10%) is interstitial inflammation 1\u20132 weeks after a drug such as a beta-lactam, sulfonamide, NSAID or PPI (slide 22).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 22, 39'},
+
+{id:'aki-e6', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'etiology', concept:'aki-postrenal-drugs',
+ tags:['recall'], source:'slide',
+ stem:'Which medication can cause postrenal AKI through its anticholinergic effect?',
+ options:[
+  {t:'Oxybutynin', correct:true, why:'Slide 24 lists anticholinergic medications (oxybutynin, amitriptyline, hydroxyzine) among postrenal causes.'},
+  {t:'Acyclovir', correct:false, why:'Acyclovir causes postrenal AKI by crystal deposition, not an anticholinergic effect (slide 24).'},
+  {t:'Gentamicin', correct:false, why:'Gentamicin, an aminoglycoside, causes ATN, an intrinsic AKI (slides 22, 34).'},
+  {t:'Lisinopril', correct:false, why:'An ACE inhibitor causes prerenal AKI through ineffective autoregulation (slides 17, 20).'}],
+ teach:'Postrenal AKI is obstruction within the urinary system. Drugs cause it two ways on slide 24: anticholinergics (oxybutynin, amitriptyline, hydroxyzine) and crystal deposition (acyclovir, indinavir).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 24'},
+
+/* ---- diagnosis: urinalysis, FENa, FEurea (slides 26–28) --------------- */
+{id:'aki-l1', skill:'read', prof:'Long', tier:'new', topic:'aki', sub:'labs', concept:'aki-lab-pattern',
+ tags:['labs'], source:'slide',
+ stem:'An oliguric patient has a urine sodium of 12 mEq/L, FENa 0.4%, hyaline casts, and no red or white cells in the urine. Which type of AKI fits?',
+ options:[
+  {t:'Prerenal', correct:true, why:'Slide 26, prerenal column: urine Na <20, FENa <1%, hyaline casts or normal sediment, no urinary RBC or WBC.'},
+  {t:'Intrinsic', correct:false, why:'Intrinsic AKI on slide 26 shows urine Na >40, FENa >2%, granular casts and 2\u20134+ RBC and WBC.'},
+  {t:'Postrenal', correct:false, why:'Postrenal on slide 26 shows urine Na >40 and variable FENa with debris or crystals.'},
+  {t:'The values cannot separate the types', correct:false, why:'Slide 26 is the table that separates the three types by exactly these values.'}],
+ teach:'In prerenal AKI the tubules work and hold on to sodium, so urine sodium and FENa are low and the sediment is bland. Damaged tubules in intrinsic AKI waste sodium and shed cells and casts (slides 26\u201327).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 26'},
+
+{id:'aki-l2', type:'numeric', skill:'calc', prof:'Long', tier:'new', topic:'aki', sub:'labs', concept:'aki-fena-calc',
+ tags:['calculation'], source:'slide',
+ stem:'An oliguric patient with no recent diuretic use has urine sodium 10 mEq/L, plasma sodium 140 mEq/L, urine creatinine 100 mg/dL and plasma creatinine 2.0 mg/dL. Calculate the FENa.',
+ units:'%', answer:0.14, tol:0.01,
+ steps:[
+  {k:'setup', t:'FENa = (UNa \u00d7 PCr) \u00f7 (PNa \u00d7 UCr) \u00d7 100', why:'The formula on slide 27.'},
+  {k:'unit', t:'(10 mEq/L \u00d7 2.0 mg/dL) \u00f7 (140 mEq/L \u00d7 100 mg/dL) \u00d7 100', why:'Sodium units cancel with sodium and creatinine units with creatinine, leaving a percent.'},
+  {k:'algebra', t:'= 20 \u00f7 14,000 \u00d7 100 = 0.142857\u2026', why:'Multiply the top and bottom pairs first, then divide, then multiply by 100.'},
+  {k:'round', t:'\u2248 0.14%', why:'Rounded only at the end, to two decimals.'}],
+ teach:'0.14% is below 1%, which in oliguria points to prerenal AKI: the tubules are reabsorbing sodium (slide 27).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 27'},
+
+{id:'aki-l3', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'labs', concept:'aki-feurea-use',
+ tags:['case'], source:'slide',
+ stem:'An oliguric patient received IV furosemide this morning. Which test best separates prerenal from intrinsic AKI in this patient?',
+ options:[
+  {t:'Fractional excretion of urea (FEurea)', correct:true, why:'Slide 28: FEurea is used with recent diuretic use because FENa is not reliable then, and urea is unaffected by diuretics.'},
+  {t:'Fractional excretion of sodium (FENa)', correct:false, why:'Slide 28: diuretics increase sodium excretion, so FENa is not accurate after a diuretic.'},
+  {t:'Urine sodium alone', correct:false, why:'A loop diuretic raises urine sodium for the same reason it distorts FENa (slide 28).'},
+  {t:'Serum creatinine alone', correct:false, why:'SCr shows that kidney function fell (slide 8) but does not separate prerenal from intrinsic causes (slide 26).'}],
+ teach:'A diuretic makes the kidney excrete sodium whatever the cause, which falsely raises FENa. Urea handling is not changed by diuretics, so FEurea keeps its meaning: <35% prerenal, >35% intrinsic (slides 26, 28).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 26, 28'},
+
+{id:'aki-l4', type:'numeric', skill:'calc', prof:'Long', tier:'new', topic:'aki', sub:'labs', concept:'aki-feurea-calc',
+ tags:['calculation'], source:'slide',
+ stem:'After a dose of furosemide, an oliguric patient has urine urea 300 mg/dL, plasma urea 40 mg/dL, urine creatinine 50 mg/dL and plasma creatinine 3.0 mg/dL. Calculate the FEurea.',
+ units:'%', answer:45, tol:0.5,
+ steps:[
+  {k:'setup', t:'FEurea = (Uurea \u00d7 PCr) \u00f7 (Purea \u00d7 UCr) \u00d7 100', why:'The formula on slide 28.'},
+  {k:'unit', t:'(300 mg/dL \u00d7 3.0 mg/dL) \u00f7 (40 mg/dL \u00d7 50 mg/dL) \u00d7 100', why:'All four values in mg/dL, so the units cancel to a percent.'},
+  {k:'algebra', t:'= 900 \u00f7 2,000 \u00d7 100 = 45%', why:'900 \u00f7 2,000 = 0.45; \u00d7 100 = 45. Nothing to round.'}],
+ teach:'45% is above 35%, which points to intrinsic AKI on slide 26. FEurea is the test to use here because the furosemide makes FENa unreliable (slide 28).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 26, 28'},
+
+{id:'aki-l5', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'labs', concept:'aki-fena-atn',
+ tags:['labs'], source:'slide',
+ stem:'In an oliguric patient, a FENa above 2% suggests which process?',
+ options:[
+  {t:'Acute tubular necrosis', correct:true, why:'Slide 27: FENa >2% \u2192 ATN (tubular damage, inability to concentrate sodium).'},
+  {t:'Prerenal AKI', correct:false, why:'Prerenal AKI gives FENa <1% because sodium reabsorption increases (slide 27).'},
+  {t:'Normal kidney function', correct:false, why:'Slide 27 reads FENa only in the setting of oliguria, where >2% marks tubular damage.'},
+  {t:'Recent diuretic use, so the value is accurate', correct:false, why:'Recent diuretic use makes FENa unreliable, not accurate (slide 28).'}],
+ teach:'FENa is the share of filtered sodium that ends up in the urine. Working tubules in prerenal AKI keep it below 1%; damaged tubules in ATN let it rise above 2% (slide 27).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 27'},
+
+/* ---- drug-induced nephrotoxicity (slides 30–41) ----------------------- */
+{id:'aki-n1', type:'match', skill:'tell', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-dikd-mechanism',
+ tags:['matching'], source:'slide',
+ stem:'Match each drug to the type of kidney injury Dr. Long\u2019s charts place it under.',
+ left:'Drug', right:'Type of injury',
+ pairs:[
+  {l:'NSAIDs', r:'Hemodynamically mediated injury', why:'Slide 32: NSAIDs head the hemodynamically mediated list with ACEIs/ARBs, cyclosporine, tacrolimus and diuretics.'},
+  {l:'Amphotericin B', r:'Acute tubular necrosis', why:'Slide 32: amphotericin B is under acute tubular necrosis (also slide 34).'},
+  {l:'Mannitol', r:'Osmotic nephrosis', why:'Slide 32: mannitol is under osmotic nephrosis (also slide 41).'},
+  {l:'Acyclovir', r:'Intratubular obstruction', why:'Slide 32: acyclovir is under intratubular obstruction (obstructive nephropathy).'},
+  {l:'Proton pump inhibitors', r:'Acute interstitial nephritis', why:'Slide 32: PPIs are under acute interstitial nephritis (also slides 22, 39).'}],
+ teach:'The slide 32 charts sort drug-induced kidney disease by mechanism: hemodynamic, tubular epithelial damage (ATN, osmotic nephrosis), tubulointerstitial (AIN), obstructive, and vascular. One drug can sit in more than one row; NSAIDs also cause AIN.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 32'},
+
+{id:'aki-n2', type:'match', skill:'tell', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-atn-onset',
+ tags:['matching'], source:'slide',
+ stem:'Match each drug to when its nephrotoxicity typically appears.',
+ left:'Drug', right:'Onset',
+ pairs:[
+  {l:'Aminoglycosides', r:'5\u201310 days into therapy', why:'Slide 35.'},
+  {l:'Cisplatin', r:'3\u20134 days into therapy', why:'Slide 37.'},
+  {l:'Vancomycin', r:'4\u20138 days into therapy', why:'Slide 38.'},
+  {l:'Amphotericin B', r:'Days to weeks into therapy', why:'Slide 36.'}],
+ teach:'The ATN drugs differ in onset: cisplatin 3\u20134 days, vancomycin 4\u20138 days, aminoglycosides 5\u201310 days, amphotericin B days to weeks (slides 35\u201338). Drug-induced AIN comes 1\u20132 weeks after exposure (slide 39).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 35\u201338'},
+
+{id:'aki-n3', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-electrolytes-amphob-cis',
+ tags:['recall'], source:'slide',
+ stem:'Which pair of nephrotoxic drugs is associated with low magnesium, calcium and potassium?',
+ options:[
+  {t:'Amphotericin B and cisplatin', correct:true, why:'Slides 36 and 37 both state: associated with \u2193Mg, \u2193Ca, \u2193K.'},
+  {t:'Vancomycin and aminoglycosides', correct:false, why:'Slides 35 and 38 give no electrolyte association for these two.'},
+  {t:'Mannitol and dextran', correct:false, why:'These cause osmotic nephrosis (slide 41), with no electrolyte association on the slide.'},
+  {t:'Acyclovir and indinavir', correct:false, why:'These cause crystal deposition, a postrenal mechanism (slide 24).'}],
+ teach:'Amphotericin B and cisplatin both waste magnesium, calcium and potassium, and both preventions include correcting electrolyte abnormalities and 0.9% NaCl hydration (slides 36\u201337).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 36\u201337'},
+
+{id:'aki-n4', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-aminoglycoside-prevention', multi:true,
+ tags:['list'], source:'slide',
+ stem:'A patient must receive gentamicin. Which measures lower the risk of aminoglycoside nephrotoxicity? Select all that apply.',
+ options:[
+  {t:'Use it for the shortest necessary time', correct:true, why:'Slide 35, prevention: avoid when possible and use for the shortest necessary time.'},
+  {t:'Dose by therapeutic drug monitoring', correct:true, why:'Slide 35, prevention: dose based on therapeutic drug monitoring (TDM).'},
+  {t:'Consider extended-interval dosing', correct:true, why:'Slide 35, prevention: consider extended-interval dosing.'},
+  {t:'Aim for high blood concentrations', correct:false, why:'High blood concentrations are a drug-related risk factor on slide 35.'},
+  {t:'Prolong the course of therapy', correct:false, why:'Prolonged therapy and cumulative dose are risk factors on slide 35.'}],
+ teach:'Aminoglycoside toxicity grows with cumulative dose, prolonged therapy and high blood concentrations, so prevention limits each: shortest course, TDM-based dosing, extended-interval dosing (slide 35).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 35'},
+
+{id:'aki-n5', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-amphob-prevention',
+ tags:['case'], source:'slide',
+ stem:'A patient with hypokalemia needs amphotericin B. Which plan lowers the risk of nephrotoxicity?',
+ options:[
+  {t:'Use a lipid formulation, correct potassium, and hydrate with 0.9% NaCl', correct:true, why:'Slide 36, prevention: lipid formulations when the drug cannot be avoided, correct electrolyte abnormalities, 0.9% NaCl before the infusion and daily.'},
+  {t:'Use conventional amphotericin B over a short infusion', correct:false, why:'Slide 36 lists short infusion times and formulation as drug-related risk factors.'},
+  {t:'Give a loop diuretic before each dose', correct:false, why:'Slide 36 prevents toxicity with hydration, not diuresis; loop diuretics show no benefit for AKI prevention (slide 45).'},
+  {t:'Leave the potassium uncorrected until the course ends', correct:false, why:'Hypokalemia is a patient-related risk factor, and correcting electrolytes is part of prevention (slide 36).'}],
+ teach:'Amphotericin B risk rises with hypokalemia, large and cumulative doses, short infusion times and the conventional formulation. The slide 36 prevention is a lipid formulation (L-AMB, ABCD, ABLC), electrolyte correction and saline hydration.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 36'},
+
+{id:'aki-n6', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-cisplatin-prevention',
+ tags:['recall'], source:'slide',
+ stem:'Which alternative does the cisplatin slide name for lowering the risk of platinum nephrotoxicity?',
+ options:[
+  {t:'Carboplatin', correct:true, why:'Slide 37, prevention: consider alternatives (i.e. carboplatin) if possible.'},
+  {t:'Amphotericin B', correct:false, why:'An antifungal that is itself an ATN cause (slides 34, 36).'},
+  {t:'Foscarnet', correct:false, why:'An antiviral listed as an ATN cause (slide 22), not a platinum alternative.'},
+  {t:'Vancomycin', correct:false, why:'A broad-spectrum antibiotic and an ATN cause (slide 34).'}],
+ teach:'Cisplatin prevention on slide 37: consider carboplatin, add a cytoprotective inorganic phosphate agent in high-risk patients, correct electrolytes, and hydrate with 0.9% NaCl starting 12\u201324 hours before the infusion, titrated to urine output of 100\u2013150 mL/hr.',
+ note:'Slide 32 lists carboplatin with cisplatin under acute tubular necrosis, so carboplatin is a lower-risk alternative, not a drug without risk.',
+ note:'DiPiro 13e Ch 68 (p. 16) gives cisplatin hydration at 100\u2013250 mL/hr to keep urine flow at 3\u20134 L/day, and calls amifostine an organic thiophosphate; slide 37 gives UO 100\u2013150 mL/hr and an inorganic phosphate. An exam written from the lecture keys the slide.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 37'},
+
+{id:'aki-n7', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-vanco-risk', multi:true,
+ tags:['list'], source:'slide',
+ stem:'Which are drug-related risk factors for vancomycin nephrotoxicity? Select all that apply.',
+ options:[
+  {t:'High area under the curve (AUC)', correct:true, why:'Slide 38, drug-related risk factors.'},
+  {t:'High trough concentration', correct:true, why:'Slide 38, drug-related risk factors.'},
+  {t:'Loading dose', correct:true, why:'Slide 38, drug-related risk factors.'},
+  {t:'Obesity', correct:false, why:'Obesity is on slide 38, but as a patient-related risk factor, not a drug-related one.'},
+  {t:'Liposomal formulation', correct:false, why:'Lipid formulations are the amphotericin B prevention on slide 36; they have no place on the vancomycin slide.'}],
+ teach:'Slide 38 splits vancomycin risk into patient-related (obesity, severity of illness) and drug-related (loading dose, high AUC, high trough, duration), and prevents it with weight- and renal-function-based dosing and TDM.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 38'},
+
+{id:'aki-n8', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-ain-case',
+ tags:['case'], source:'slide',
+ stem:'Ten days after starting a cephalosporin, a patient develops unexplained AKI with fever, rash and eosinophilia. What is the first step in treatment?',
+ options:[
+  {t:'Discontinue the cephalosporin', correct:true, why:'Slide 40: the treatment of AIN is to discontinue the offending agent.'},
+  {t:'Start prednisone for every patient', correct:false, why:'Slide 40: corticosteroid therapy is controversial and only considered under conditions; it is not the first step.'},
+  {t:'Add vancomycin to the regimen', correct:false, why:'Vancomycin is itself nephrotoxic (slide 38) and is listed under AIN on slide 32.'},
+  {t:'Begin hemodialysis', correct:false, why:'Acute dialysis is reserved for the AEIOU indications (slide 49); none is described.'}],
+ teach:'A beta-lactam 1\u20132 weeks earlier plus fever, rash and eosinophilia points to antibiotic-induced AIN (slide 39). Stopping the drug comes first, and recovery is best when AIN is diagnosed within 2 weeks of injury (slide 40).',
+ note:'DiPiro 13e Ch 68 (p. 36) says corticosteroids may be beneficial if started soon after diagnosis; slide 40 calls them controversial. An exam written from the lecture keys the slide.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 39\u201340'},
+
+{id:'aki-n9', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-ain-diagnosis',
+ tags:['recall'], source:'slide',
+ stem:'How is a definitive diagnosis of drug-induced AIN made?',
+ options:[
+  {t:'Kidney biopsy', correct:true, why:'Slide 39: definitive diagnosis only by kidney biopsy.'},
+  {t:'FENa below 1%', correct:false, why:'FENa <1% points to prerenal AKI (slide 27), not AIN.'},
+  {t:'The fever, rash and eosinophilia triad', correct:false, why:'The triad raises suspicion in antibiotic-induced AIN (slide 39), but slide 39 reserves definitive diagnosis for biopsy.'},
+  {t:'A serum creatinine above 4 mg/dL', correct:false, why:'SCr >4 mg/dL is a stage 3 criterion (slide 12) and says nothing about the cause.'}],
+ teach:'AIN is suspected with recent drug exposure and unexplained AKI, and the antibiotic triad supports it, but only a kidney biopsy confirms it (slide 39).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 39'},
+
+{id:'aki-n10', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'drugs', concept:'aki-osmotic-nephrosis',
+ tags:['recall'], source:'slide',
+ stem:'Which agent causes kidney injury by osmotic nephrosis?',
+ options:[
+  {t:'Hydroxyethyl starch', correct:true, why:'Slide 41: mannitol, low molecular weight dextran and hydroxyethyl starch cause osmotic nephrosis.'},
+  {t:'Tobramycin', correct:false, why:'An aminoglycoside and an ATN cause by accumulation in proximal tubular cells (slides 34\u201335).'},
+  {t:'Rifampin', correct:false, why:'An antibiotic cause of AIN (slide 39).'},
+  {t:'Indinavir', correct:false, why:'Causes crystal deposition (slide 24) and nephrolithiasis (slide 32).'}],
+ teach:'Osmotic nephrosis is cellular uptake by pinocytosis, vacuoles fusing with lysosomes, then cellular swelling and tubular occlusion. Drugs and drug vehicles cause it, and excessive doses and high infusion rates raise the risk (slide 41).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 41'},
+
+/* ---- prevention and treatment (slides 43–50) -------------------------- */
+{id:'aki-p1', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'treat', concept:'aki-fluid-choice',
+ tags:['recall'], source:'slide',
+ stem:'Which fluid is preferred for intravascular volume expansion to prevent AKI?',
+ options:[
+  {t:'Lactated Ringer\u2019s', correct:true, why:'Slide 44: isotonic crystalloids are preferred over colloids, and lactated Ringer\u2019s and Plasma-Lyte rank above normal saline.'},
+  {t:'Albumin', correct:false, why:'Albumin is a colloid; slide 44 prefers isotonic crystalloids over colloids.'},
+  {t:'Normal saline over lactated Ringer\u2019s', correct:false, why:'Slide 44 ranks lactated Ringer\u2019s and Plasma-Lyte above normal saline.'},
+  {t:'No fluid; prophylactic hemodialysis instead', correct:false, why:'Slide 44: prophylactic RRT such as hemodialysis has no proven benefit.'}],
+ teach:'The best treatment of AKI is prevention. Volume expansion helps volume-depleted and high-risk patients, using isotonic crystalloids (lactated Ringer\u2019s, Plasma-Lyte > normal saline) rather than colloids; prophylactic RRT has no proven benefit (slide 44).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 44'},
+
+{id:'aki-p2', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'treat', concept:'aki-no-benefit', multi:true,
+ tags:['list'], source:'slide',
+ stem:'Which strategies show no clinical benefit for preventing AKI? Select all that apply.',
+ options:[
+  {t:'Loop diuretics', correct:true, why:'Slide 45: loop diuretics have theoretical benefits but no clinical benefit for AKI prevention.'},
+  {t:'Low-dose dopamine', correct:true, why:'Slide 46: no clinical benefit, and potential harm in AKI.'},
+  {t:'Prophylactic hemodialysis', correct:true, why:'Slide 44: prophylactic RRT such as hemodialysis has no proven benefit.'},
+  {t:'Isotonic crystalloid volume expansion in a volume-depleted patient', correct:false, why:'Slide 44: volume expansion with isotonic crystalloids is beneficial for volume-depleted and high-risk patients.'}],
+ teach:'Of the prevention strategies on slides 44\u201346, only volume expansion with isotonic crystalloids helps. Loop diuretics, low-dose dopamine and prophylactic RRT do not, and fenoldopam lacks quality data.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 44\u201346'},
+
+{id:'aki-p3', type:'blank', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'treat', concept:'aki-map-goal',
+ tags:['blank'], source:'slide',
+ stem:'In AKI supportive care, cardiac output and blood pressure are maintained to a goal mean arterial pressure above ___ mmHg.',
+ accept:['65', '65 mmHg'],
+ why:'Slide 47: maintain cardiac output/blood pressure (renal perfusion), goal MAP >65 mmHg.',
+ teach:'Keeping MAP above 65 mmHg keeps the kidneys perfused while the causal factors are corrected, nephrotoxins stopped and medications renally dosed (slide 47).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 47'},
+
+{id:'aki-p4', type:'match', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'treat', concept:'aki-aeiou',
+ tags:['matching'], source:'slide',
+ stem:'Match each letter of AEIOU to its indication for acute hemodialysis.',
+ left:'Letter', right:'Indication',
+ pairs:[
+  {l:'A', r:'Metabolic acidosis from accumulated acids', why:'Slide 49: Acidosis.'},
+  {l:'E', r:'Electrolyte abnormalities such as hyperkalemia', why:'Slide 49: Electrolyte abnormalities.'},
+  {l:'I', r:'Toxic ingestion of a dialyzable substance', why:'Slide 49: Ingestion/Intoxication.'},
+  {l:'O', r:'Significant fluid overload', why:'Slide 49: Overload.'},
+  {l:'U', r:'Symptomatic uremia (encephalopathy, pericarditis)', why:'Slide 49: Uremia.'}],
+ teach:'Acute dialysis is started for refractory complications, not for a creatinine number: acidosis, electrolytes (hyperkalemia), ingestion of a dialyzable toxin, overload and symptomatic uremia (slides 49, 68).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 49'},
+
+{id:'aki-p5', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'treat', concept:'aki-dialyzable', multi:true,
+ tags:['list'], source:'slide',
+ stem:'Which toxic ingestions are dialyzable indications for acute hemodialysis? Select all that apply.',
+ options:[
+  {t:'Lithium', correct:true, why:'Slide 49 footnote: salicylates, lithium, methanol, ethylene glycol, theophylline, phenobarbital.'},
+  {t:'Salicylates', correct:true, why:'Slide 49 footnote.'},
+  {t:'Ethylene glycol', correct:true, why:'Slide 49 footnote.'},
+  {t:'Amphotericin B', correct:false, why:'Amphotericin B is a nephrotoxin (slide 36), not on the dialyzable list on slide 49.'},
+  {t:'Mannitol', correct:false, why:'Mannitol causes osmotic nephrosis (slide 41); it is not on the dialyzable list on slide 49.'}],
+ teach:'The "I" of AEIOU covers toxic ingestion of dialyzable substances: salicylates, lithium, methanol, ethylene glycol, theophylline and phenobarbital (slide 49).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 49'},
+
+{id:'aki-p6', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'treat', concept:'aki-plan-of-action',
+ tags:['recall'], source:'slide',
+ stem:'Which step belongs to Dr. Long\u2019s AKI plan of action?',
+ options:[
+  {t:'Treat complications rather than the creatinine number', correct:true, why:'Slide 68, step 7.'},
+  {t:'Start dialysis early in every patient', correct:false, why:'Slide 68, step 8: avoid unnecessary early dialysis.'},
+  {t:'Continue every home medication unchanged', correct:false, why:'Slides 66\u201367: decide which drugs to hold or adjust, and review and adjust medications as kidney function changes.'},
+  {t:'Use colloids for volume expansion', correct:false, why:'Slide 67, step 3: use balanced crystalloids when volume expansion is indicated.'}],
+ teach:'The plan: find the cause, assess volume, use balanced crystalloids, stop avoidable nephrotoxins, adjust drugs, monitor, treat complications not the number, avoid early dialysis, start RRT for refractory complications (AEIOU), follow up and re-adjust drugs as function improves (slides 67\u201368).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 67\u201368'},
+
+/* ---- volume overload and loop diuretics (slides 52–58) ---------------- */
+{id:'aki-v1', type:'numeric', skill:'calc', prof:'Long', tier:'new', topic:'aki', sub:'diuretics', concept:'aki-loop-conversion',
+ tags:['calculation'], source:'slide',
+ stem:'A patient on furosemide 20 mg IV is switched to torsemide IV. What is the equivalent torsemide IV dose?',
+ units:'mg', answer:20, tol:0.5,
+ steps:[
+  {k:'setup', t:'IV furosemide \u2192 PO furosemide \u2192 PO torsemide \u2192 IV torsemide', why:'The three steps on slide 54 for an IV drug #1 to IV drug #2 conversion.'},
+  {k:'unit', t:'Step 1: 20 mg IV furosemide \u00d7 2 = 40 mg PO furosemide', why:'Furosemide IV:PO is 1:2 (slide 54, second column).'},
+  {k:'algebra', t:'Step 2: 40 mg PO furosemide = 20 mg PO torsemide', why:'Equivalent PO doses 40:1:20 for furosemide:bumetanide:torsemide (slide 54, first column).'},
+  {k:'algebra', t:'Step 3: 20 mg PO torsemide \u00d7 1 = 20 mg IV torsemide', why:'Torsemide IV:PO is 1:1 (slide 54, second column).'}],
+ teach:'Go through the oral doses: IV to PO for the first drug by its IV:PO ratio, PO to PO by 40:1:20, then PO to IV for the second drug. Only furosemide changes between IV and PO (1:2) (slides 53\u201354).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 54'},
+
+{id:'aki-v2', type:'numeric', skill:'calc', prof:'Long', tier:'new', topic:'aki', sub:'diuretics', concept:'aki-loop-conversion',
+ tags:['calculation'], dupOf:'aki-v1', source:'slide',
+ stem:'A patient takes furosemide 80 mg PO daily and is admitted with volume overload. What is the equivalent IV bumetanide dose?',
+ units:'mg', answer:2, tol:0.05,
+ steps:[
+  {k:'setup', t:'PO furosemide \u2192 PO bumetanide \u2192 IV bumetanide', why:'Slide 54: skip the first step when the starting drug is already PO.'},
+  {k:'algebra', t:'80 mg PO furosemide \u00f7 40 \u00d7 1 = 2 mg PO bumetanide', why:'Equivalent PO doses 40:1 for furosemide:bumetanide (slide 54).'},
+  {k:'algebra', t:'2 mg PO bumetanide \u00d7 1 = 2 mg IV bumetanide', why:'Bumetanide IV:PO is 1:1 (slide 54).'}],
+ teach:'Furosemide 40 mg PO equals bumetanide 1 mg PO, and bumetanide has an IV:PO ratio of 1:1, so 80 mg PO furosemide equals 2 mg IV bumetanide (slides 53\u201354).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 54'},
+
+{id:'aki-v3', skill:'tell', prof:'Long', tier:'new', topic:'aki', sub:'diuretics', concept:'aki-loop-bioavailability',
+ tags:['recall'], source:'slide',
+ stem:'Why does furosemide have an IV:PO ratio of 1:2 while bumetanide and torsemide are 1:1?',
+ options:[
+  {t:'Furosemide oral bioavailability is about 50%', correct:true, why:'Slide 53: furosemide bioavailability 50%, IV:PO 1:2; bumetanide and torsemide 80\u2013100%, 1:1.'},
+  {t:'Furosemide is twice as potent orally', correct:false, why:'Half of an oral dose reaches the blood (slide 53), so the oral dose must be doubled, not halved.'},
+  {t:'Bumetanide and torsemide are not absorbed orally', correct:false, why:'Their bioavailability is 80\u2013100% (slide 53), the reason their IV and PO doses match.'},
+  {t:'Furosemide is cleared only by the liver', correct:false, why:'Slide 53 explains the ratio by bioavailability, not by route of clearance.'}],
+ teach:'With about half of an oral furosemide dose absorbed, 40 mg PO delivers about what 20 mg IV does. Bumetanide and torsemide are nearly completely absorbed, so their doses are the same by either route (slide 53).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 53'},
+
+{id:'aki-v4', skill:'recall', prof:'Long', tier:'new', topic:'aki', sub:'diuretics', concept:'aki-ethacrynic',
+ tags:['recall'], source:'slide',
+ stem:'Which loop diuretic is the most ototoxic?',
+ options:[
+  {t:'Ethacrynic acid', correct:true, why:'Slide 53: ethacrynic acid is the most ototoxic.'},
+  {t:'Furosemide', correct:false, why:'Slide 53 names ethacrynic acid, not furosemide, as the most ototoxic.'},
+  {t:'Bumetanide', correct:false, why:'Slide 53 names ethacrynic acid as the most ototoxic.'},
+  {t:'Torsemide', correct:false, why:'Slide 53 names ethacrynic acid as the most ototoxic.'}],
+ teach:'Ethacrynic acid is the most ototoxic loop diuretic, so slide 53 reserves it for one situation only.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 53'},
+
+{id:'aki-v5', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'diuretics', concept:'aki-renal-insufficiency-loop',
+ tags:['case'], source:'slide',
+ stem:'A patient with CrCl ~15 mL/min has little response to the usual furosemide dose. What explains this?',
+ options:[
+  {t:'Only 10\u201320% as much loop diuretic reaches the tubular fluid', correct:true, why:'Slide 55: at CrCl ~15, only 10\u201320% as much loop diuretic is delivered into tubular fluid, so higher doses may be needed.'},
+  {t:'Loop diuretics stop working below a CrCl of 30', correct:false, why:'Slide 55 says higher doses may be needed, dosed on response, up to a ceiling dose; it does not say they stop working.'},
+  {t:'The oral bioavailability rises in renal failure', correct:false, why:'Slide 55 explains the poor response by reduced delivery into tubular fluid, not by absorption.'},
+  {t:'Thiazides are needed because loop diuretics act in the distal tubule', correct:false, why:'Thiazide-type diuretics act at the distal convoluted tubule (slide 58); loop diuretics do not.'}],
+ teach:'Loop diuretics act from inside the tubule, so less drug delivered means less effect. Doses are raised by response along a sigmoidal dose-response curve up to a maximal ceiling dose (slides 55\u201356).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 55\u201356'},
+
+{id:'aki-v6', skill:'apply', prof:'Long', tier:'new', topic:'aki', sub:'diuretics', concept:'aki-diuretic-resistance',
+ tags:['case'], source:'slide',
+ stem:'A patient on oral furosemide stays volume overloaded because of poor absorption. What is the solution for this cause of diuretic resistance?',
+ options:[
+  {t:'Switch to parenteral therapy', correct:true, why:'Slide 57: reduced oral bioavailability (usually furosemide) \u2192 use parenteral therapy.'},
+  {t:'Increase dietary sodium', correct:false, why:'Excess sodium intake is itself a cause of resistance; the solution is to decrease it (slide 57).'},
+  {t:'Stop the loop diuretic and start dopamine', correct:false, why:'Dopamine shows no clinical benefit and potential harm in AKI (slide 46).'},
+  {t:'Give the same oral dose less often', correct:false, why:'For an inadequate dose, slide 57 shortens the interval; poor absorption is fixed by the parenteral route.'}],
+ teach:'Slide 57 pairs each cause with a solution: excess sodium \u2192 cut sodium; poor oral bioavailability \u2192 parenteral therapy; inadequate dose \u2192 increase dose, shorten interval or give a continuous infusion, or add a thiazide.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 57'},
+
+{id:'aki-v7', skill:'tell', prof:'Long', tier:'new', topic:'aki', sub:'diuretics', concept:'aki-loop-thiazide',
+ tags:['mechanism'], source:'slide',
+ stem:'Why does adding a thiazide-type diuretic help a patient on chronic loop diuretic therapy?',
+ options:[
+  {t:'It blocks the rebound sodium reabsorption at the distal convoluted tubule', correct:true, why:'Slide 58: chronic loop therapy raises sodium delivery to the DCT and sodium reabsorption there; a thiazide works at the DCT and antagonizes this rebound.'},
+  {t:'It raises the oral bioavailability of furosemide', correct:false, why:'Slide 58 explains the synergy by the DCT rebound, not by absorption.'},
+  {t:'It works only when GFR is above 60 mL/min', correct:false, why:'Slide 58: the combination is effective even at GFR <20 mL/min.'},
+  {t:'It replaces the loop diuretic at the loop of Henle', correct:false, why:'The thiazide acts at the distal convoluted tubule and is added to, not substituted for, the loop diuretic (slide 58).'}],
+ teach:'Chronic loop diuretic use sends more sodium to the distal convoluted tubule, which reabsorbs more and blunts the effect. A thiazide-type diuretic such as metolazone acts at the DCT, giving a synergistic response, even at GFR <20 mL/min (slide 58; concept map p. 10).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 58; Acute Kidney Injury Concept Map.pdf p. 10'},
+
+/* ---- contrast-induced nephropathy (slides 60–63) ---------------------- */
+{id:'aki-c1', skill:'apply', prof:'Long', tier:'new', topic:'dikd', sub:'cin', concept:'aki-cin-prevention',
+ tags:['case'], source:'slide',
+ stem:'A 72-year-old with diabetes and GFR 45 mL/min/1.73 m\u00b2 needs a CT scan with iodinated contrast. Which measure has the most evidence for preventing contrast-induced nephropathy?',
+ options:[
+  {t:'0.9% NaCl 1\u20131.5 mL/kg/hr before and after the contrast', correct:true, why:'Slide 62, step 4 (marked "most evidence"): 0.9% NaCl 1\u20131.5 mL/kg/hr 3\u201312 hours before and 6\u201312 hours after contrast in high-risk patients.'},
+  {t:'N-acetylcysteine 600\u20131200 mg PO twice daily', correct:false, why:'Slide 63: questionable evidence, and no benefit vs 0.9% NaCl in the PRESERVE trial.'},
+  {t:'Sodium bicarbonate infusion', correct:false, why:'Slide 63: questionable evidence, and no benefit vs 0.9% NaCl in the PRESERVE trial.'},
+  {t:'A high-osmolar contrast agent', correct:false, why:'Slide 62, step 3: avoid high-osmolar contrast media and use the lowest dose of iso- or low-osmolar media.'}],
+ teach:'This patient has three CIN risk factors (age >60, diabetes, GFR <60) (slide 61). Prevention: assess risk and consider other imaging, hold NSAIDs and diuretics, use the lowest dose of iso- or low-osmolar contrast, hydrate with 0.9% NaCl, and check SCr every 24 hours until it peaks (slide 62).',
+ note:'In the DiPiro 13e Ch 68 Table 68-3 text the post-contrast saline duration appears to read 6\u201324 hours (not yet confirmed on the page image); slide 62 gives 6\u201312 hours. An exam written from the lecture keys the slide.',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slides 61\u201363'},
+
+{id:'aki-c2', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'cin', concept:'aki-cin-hold',
+ tags:['recall'], source:'slide',
+ stem:'Before iodinated contrast in a high-risk patient, which medications does Dr. Long\u2019s prevention list say to hold?',
+ options:[
+  {t:'NSAIDs and diuretics', correct:true, why:'Slide 62, step 2: hold medications that increase the risk of CIN or dehydration (NSAIDs, diuretics).'},
+  {t:'Proton pump inhibitors and antacids', correct:false, why:'PPIs are a cause of AIN (slide 39), not on the CIN hold list on slide 62.'},
+  {t:'Lithium and phenobarbital', correct:false, why:'These are dialyzable ingestions on slide 49, not the CIN hold list.'},
+  {t:'Isotonic crystalloids', correct:false, why:'Saline hydration is the prevention with the most evidence (slide 62); it is given, not held.'}],
+ teach:'NSAIDs reduce renal perfusion and diuretics cause dehydration, both of which raise CIN risk, so they are held around the contrast exposure (slide 62).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 62'},
+
+{id:'aki-c3', skill:'recall', prof:'Long', tier:'new', topic:'dikd', sub:'cin', concept:'aki-cin-mechanism',
+ tags:['mechanism'], source:'slide',
+ stem:'What are the primary mechanisms of contrast-induced nephropathy?',
+ options:[
+  {t:'Direct cellular toxicity and renal ischemia', correct:true, why:'Slide 60: primary mechanisms are direct cellular toxicity and renal ischemia.'},
+  {t:'Interstitial inflammation 1\u20132 weeks after exposure', correct:false, why:'This describes drug-induced AIN (slide 39).'},
+  {t:'Crystal deposition in the tubules', correct:false, why:'Crystal deposition is the postrenal mechanism of acyclovir and indinavir (slide 24).'},
+  {t:'Loss of efferent arteriole constriction', correct:false, why:'This is the ACEI/ARB hemodynamic mechanism (slides 19\u201320).'}],
+ teach:'Contrast injures tubular cells directly and lowers renal blood flow. Arterial administration, large-volume or hyperosmolar contrast, and patient risk factors raise the risk (slides 60\u201361).',
+ cite:'AKI (AKI_lecture_spring_2027_students.pdf) slide 60'}
+);

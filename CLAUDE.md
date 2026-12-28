@@ -1,6 +1,6 @@
 # PHAR 4345 Pharmacotherapeutics IV: Renal Disorders (Spring 2027) — exam drill
 
-State as of 2026-12-13, after setup (no lecture ingested yet).
+State as of 2026-12-28, after the first ingest (Long, AKI; not published).
 
 - Repository created 2026-12-13 by Claude in Louis's Chrome (github.com/new), public.
   GitHub Pages is not switched on yet: there is no site until the first lecture's
@@ -105,7 +105,9 @@ Use: practice exams mirror these counts per professor and topic (core `exams[].p
   exam-groups folders split by the same professor rows.
 
 ## Waiting on Louis
-- The first slide decks and transcripts in the Drive folder (classes start Mon 1/4).
+- Louis's yes on the 49 AKI questions (shown at /preview/ once Pages is on; asks-first rule for content).
+- The 1/19 AKI transcript or filled-in slides; the Sample AKI Staging Questions answer key.
+- The other decks (Beck Exam 1 decks; Smith, Yendapally, Beck Exam 2 decks; Long dialysis and transplant).
 
 ## Course drug list (Drive, added by Louis 2026-12-17)
 `PT+IV+Renal+Drug+List+2027.xlsx` (Drive id 1LKOyIfCW7A3b9d72ZQ1ISQfP-zht5OpH; file author Dr. Helen E. Smith):
@@ -135,8 +137,7 @@ Handoff from the renal-exam-drill channel (2026-12-21): Louis is getting Foye's 
 ## Handoff (2026-12-21)
 Louis sent a catch-up from his renal-exam-drill channel: changes to this repo are made from this
 session from now on; that channel's helper no longer changes the repo.
-- Weekly kit update: Louis chose "Attach Renal", but the Kit updater chat needs him to type it there,
-  so Renal is not attached to the weekly kit update yet.
+- Weekly kit update: the kit's COURSES.md records Renal attached to the Kit updater on 2026-12-24.
 
 ## Restore after a container restart
 Clone this repo and lglouis3-create/exam-drill-kit; re-read the syllabus from Drive by the id above.

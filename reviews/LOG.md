@@ -18,3 +18,11 @@
 ## 2026-12-18 — drug list tab planned
 - Louis asked for the drug list tab. `tools/make_drug_tables.py` wrote `src/drug_tables.js` from his course drug list (9 tables, 101 rows; one spelling fix he approved: etelcalcetide). Not switched on yet: the site waits on the first slides.
 - Checks: NOT RUN (no site build yet); the data file loads in node (9 tables).
+
+## 2026-12-28 — first ingest: Long, AKI and drug-induced nephrotoxicity
+- Handoff from the renal-exam-drill channel recorded; question-distribution PDF figures copied into CLAUDE.md.
+- Ingested the AKI student deck (69 slides) and the concept map; 49 questions written in `src/q2_AKI.js`
+  (single, select-all, 7 matching, 5 numeric, 1 fill-in), every one cited by slide.
+- DiPiro 13e Ch 64 and Ch 68 compared against the deck (subagent, full read); conflicts in `note` fields and
+  OPEN_QUESTIONS 4-5. Slides keyed throughout.
+- Sample questions removed; course.js lecture, Exam 2 (Long section) and files filled in.

@@ -121,33 +121,18 @@ const COURSE = {
   professors: ['Long', 'Smith', 'Beck', 'Yendapally'],
 
   lectures: [
-    {id:'L01', deck:'Lecture01.pdf', label:'Lecture 1: title (date)', prof:'Professor', exam:1, module:'Module 1'},
+    {id:'AKI', deck:'AKI_lecture_spring_2027_students.pdf', label:'AKI and drug-induced nephrotoxicity (Tue 1/19)', prof:'Long', exam:2, module:'Long'},
   ],
 
   exams: [
-    {id:'exam1', name:'Exam 1', date:'', when:'',   // when: '2026-10-14T09:00' turns on the countdown
-     questions:4, minutes:10, sata:0,          // sample values for the sample bank; set the real blueprint
-     blurb:'',
+    {id:'exam2', name:'Exam 2 (Dr. Long section)', date:'Mon 1/25, 9:30 am', when:'2027-01-25T09:30',
+     questions:13, minutes:null, sata:0,
+     blurb:'Exam 2 has 60 questions in 90 minutes; 13 of them are on Dr. Long\u2019s AKI and drug-induced nephrotoxicity lecture. This paper covers only that lecture until the other Exam 2 decks arrive.',
      pools:[
-       {key:'all', name:'Lectures 1–4', marks:4, filter:{exam:1}},
-     ],
-     /* Only when the professor has announced counts per topic. Each part takes
-        its questions from the category whose `match` pattern fits the stem,
-        concept, subtopic and tags; `n` is a count or a [min,max] range, `min` is
-        a floor, and one part carries `rest`. `sata` is how many select-all items
-        the paper ends up with.
-     blueprint: {
-       sata: 2,
-       cats: [{key:'regulation', match:'up-?regulat|down-?regulat|desensiti'},
-              {key:'index',      match:'therapeutic index|safety index'}],
-       rest: 'other',
-       parts: [{key:'regulation', name:'receptor regulation', n:5},
-               {key:'index',      name:'therapeutic index',   n:[2,3]},
-               {key:'other',      name:'everything else',     rest:true}],
-     },
-     */},
+       {key:'aki', name:'Long: AKI and drug-induced nephrotoxicity', marks:13, filter:{exam:2}},
+     ]},
   ],
-  activeExam: 'exam1',
+  activeExam: 'exam2',
 
   skills: [
     {id:'recall', label:'Recall the fact',            short:'Recall'},
@@ -162,7 +147,7 @@ const COURSE = {
   scheduler: {model:'concept'},
 
   files: ['atlas.js', 'diagrams.js',
-          'q1_topics.js'],                 // add each new question file here, in order
+          'q1_topics.js', 'q2_AKI.js'],                 // add each new question file here, in order
 
   tools: {citeAliases:{}, citeLectures:{}, citeBareMap:{},   // the course's tables for cite_check.py,
           explainTerms:[], harvestMasks:[]},                  // explain_check.js and harvest_mask.py

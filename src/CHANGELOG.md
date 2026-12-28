@@ -8,5 +8,12 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-28 (Dr. Long: AKI, first lecture)
+- 49 questions on Dr. Long's AKI and drug-induced nephrotoxicity lecture (Exam 2), cited by slide.
+- Staging, FENa, FEurea and loop-diuretic conversion calculations with worked steps.
+- Matching items for urine output, KDIGO and RIFLE stages, AEIOU and drug-injury types.
+- Where DiPiro 13e disagrees with a slide, the question notes both; the slide is keyed.
+- Sample questions removed.
+
 ## 2026-10-02 (set up from the template)
 - Drill created from the exam-drill template: sample questions only, no course content yet.
