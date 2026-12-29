@@ -122,6 +122,7 @@ const COURSE = {
 
   lectures: [
     {id:'AKI', deck:'AKI_lecture_spring_2027_students.pdf', label:'AKI and drug-induced nephrotoxicity (Tue 1/19)', prof:'Long', exam:2, module:'Long'},
+    {id:'DIAL', deck:'Dialysis_Lecture_2027_students.pdf', label:'Medications in dialysis (Tue 2/2)', prof:'Long', exam:4, module:'Long'},
   ],
 
   exams: [
@@ -130,6 +131,12 @@ const COURSE = {
      blurb:'Exam 2 has 60 questions in 90 minutes; 13 of them are on Dr. Long\u2019s AKI and drug-induced nephrotoxicity lecture. This paper covers only that lecture until the other Exam 2 decks arrive.',
      pools:[
        {key:'aki', name:'Long: AKI and drug-induced nephrotoxicity', marks:13, filter:{exam:2}},
+     ]},
+    {id:'exam4', name:'Exam 4 (Dr. Long dialysis section)', date:'Mon 2/8, 9:30 am', when:'2027-02-08T09:30',
+     questions:12, minutes:null, sata:0,
+     blurb:'Exam 4 has 60 questions in 90 minutes; 12 of them are on Dr. Long\u2019s medications in dialysis lecture. This paper covers only that lecture until the transplant decks arrive.',
+     pools:[
+       {key:'dial', name:'Long: medications in dialysis', marks:12, filter:{exam:4}},
      ]},
   ],
   activeExam: 'exam2',
@@ -147,7 +154,7 @@ const COURSE = {
   scheduler: {model:'concept'},
 
   files: ['atlas.js', 'diagrams.js',
-          'q1_topics.js', 'q2_AKI.js'],                 // add each new question file here, in order
+          'q1_topics.js', 'q2_AKI.js', 'q3_dialysis.js'],                 // add each new question file here, in order
 
   tools: {citeAliases:{}, citeLectures:{}, citeBareMap:{},   // the course's tables for cite_check.py,
           explainTerms:[], harvestMasks:[]},                  // explain_check.js and harvest_mask.py

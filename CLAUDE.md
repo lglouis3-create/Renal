@@ -1,14 +1,23 @@
 # PHAR 4345 Pharmacotherapeutics IV: Renal Disorders (Spring 2027) — exam drill
 
-State as of 2026-12-28, after the first ingest (Long, AKI; not published).
+State as of 2026-12-29, after two ingests (Long AKI, Long dialysis; not published).
 
 - Repository created 2026-12-13 by Claude in Louis's Chrome (github.com/new), public.
   GitHub Pages is not switched on yet: there is no site until the first lecture's
   questions exist (kit rule: no empty exam and no sample questions on a live site).
 - `src/` is the kit's `template/` plus `core/` at kit commit e2f7003 (`course.js` `kit.core`).
-  `src/q1_topics.js` still holds the template's sample questions; they are replaced at the
-  first ingest and are never published.
-- Counts: 0 course questions, 0 images, 0 lectures ingested.
+- First ingest 2026-12-28: Long's AKI deck (`AKI_lecture_spring_2027_students.pptx` converted to
+  `src/decks/AKI_lecture_spring_2027_students.pdf`, gitignored) plus her "Acute Kidney Injury Concept Map.pdf".
+  Questions in `src/q2_AKI.js` (topics `aki`, `dikd`). Sample questions removed.
+- Second ingest 2026-12-29: Long's dialysis deck (`Dialysis_Lecture_2027_students.pptx` -> `src/decks/...pdf`,
+  47 slides, 22 with blanks). Questions in `src/q3_dialysis.js` (topic `dial`). Canvas "Study Tools: coming soon".
+- `course.js` exams: "Exam 2 (Dr. Long section)" 13 q and "Exam 4 (Dr. Long dialysis section)" 12 q, untimed,
+  until the other decks exist. activeExam exam2.
+- Both Long decks are student versions with fill-in blanks; no question keys a blank-only word.
+- Counts: 79 course questions (49 AKI, 30 dialysis), 0 images, 2 lectures ingested. Nothing published; Pages off.
+- DiPiro 13e Ch 64, 68 (2026-12-28) and Ch 67 (2026-12-29, id 1EJmCFHE9Xpwk27RVpOavyiki3PyxXTpU) compared
+  against the decks; conflicts in OPEN_QUESTIONS. Drive: `Renal /Slides/Exam 1..4` subfolders; DiPiro folder
+  1ITcrZCqc_9lIn7kmhppSsLsCrUNk-yuh (Ch64 1Px_v1Tr3YTXT-2RSviyox3-gVrmQYxN0, Ch68 1kqa3P0Ry0o8TNFgpQdhVFKJTSGNBapwo).
 
 ## Source: syllabus
 Google Drive folder "Renal " (1xa_3NNfpT7GSJ6UoWwpxKHs7KNSswLk_), file
@@ -105,8 +114,9 @@ Use: practice exams mirror these counts per professor and topic (core `exams[].p
   exam-groups folders split by the same professor rows.
 
 ## Waiting on Louis
-- Louis's yes on the 49 AKI questions (shown at /preview/ once Pages is on; asks-first rule for content).
-- The 1/19 AKI transcript or filled-in slides; the Sample AKI Staging Questions answer key.
+- Louis's yes on the 79 Long questions (AKI, dialysis) (shown at /preview/ once Pages is on; asks-first rule for content).
+- The 1/19 AKI and 2/2 dialysis transcripts or filled-in slides; the Sample AKI Staging Questions answer key;
+  the dialysis Study Tools when Canvas posts them.
 - The other decks (Beck Exam 1 decks; Smith, Yendapally, Beck Exam 2 decks; Long dialysis and transplant).
 
 ## Course drug list (Drive, added by Louis 2026-12-17)

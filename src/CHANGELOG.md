@@ -8,6 +8,12 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-29 (Dr. Long: medications in dialysis)
+- 30 questions on Dr. Long's medications in dialysis lecture (Exam 4), cited by slide.
+- Supplemental-dose calculation after hemodialysis, with worked steps.
+- Matching items for access maturity, AEIOU triggers, PD complications and HD timing.
+- New practice paper: Exam 4, Dr. Long dialysis section (12 questions).
+
 ## 2026-12-28 (Dr. Long: AKI, first lecture)
 - 49 questions on Dr. Long's AKI and drug-induced nephrotoxicity lecture (Exam 2), cited by slide.
 - Staging, FENa, FEurea and loop-diuretic conversion calculations with worked steps.

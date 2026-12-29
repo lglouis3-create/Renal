@@ -26,3 +26,8 @@
 - DiPiro 13e Ch 64 and Ch 68 compared against the deck (subagent, full read); conflicts in `note` fields and
   OPEN_QUESTIONS 4-5. Slides keyed throughout.
 - Sample questions removed; course.js lecture, Exam 2 (Long section) and files filled in.
+
+## 2026-12-29 — second ingest: Long, medications in dialysis (Exam 4)
+- Ingested the dialysis student deck (47 slides, 22 with blanks); 30 questions in `src/q3_dialysis.js`
+  (single, select-all, 7 matching, 1 numeric), every one cited by slide. New topic `dial`, Exam 4 Long-section paper.
+- DiPiro 13e Ch 67 compared against the deck (subagent, full read); conflicts in `note` fields and OPEN_QUESTIONS 7-8.
