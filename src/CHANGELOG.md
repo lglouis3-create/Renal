@@ -8,6 +8,12 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-30 (Dr. Beck: fluids and electrolytes)
+- 54 questions on Dr. Beck's fluids and electrolytes lectures (Exam 1), cited by slide.
+- 10 calculations with worked steps: osmolality, maintenance fluids, K dose, free water, Na deficit.
+- Corrected sodium, sodium change per liter and corrected calcium calculations added.
+- New practice paper: Exam 1, fluids and electrolytes (28 questions); it is now the active exam.
+
 ## 2026-12-29 (Dr. Long: medications in dialysis)
 - 30 questions on Dr. Long's medications in dialysis lecture (Exam 4), cited by slide.
 - Supplemental-dose calculation after hemodialysis, with worked steps.

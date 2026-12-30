@@ -31,3 +31,10 @@
 - Ingested the dialysis student deck (47 slides, 22 with blanks); 30 questions in `src/q3_dialysis.js`
   (single, select-all, 7 matching, 1 numeric), every one cited by slide. New topic `dial`, Exam 4 Long-section paper.
 - DiPiro 13e Ch 67 compared against the deck (subagent, full read); conflicts in `note` fields and OPEN_QUESTIONS 7-8.
+
+## 2026-12-30 — third ingest: Beck, fluid and electrolytes (Exam 1)
+- Ingested the F&E deck (102 slides, no blanks); equations on slides 8, 65, 76, 79 read from the pptx XML/images.
+- 54 questions in `src/q4_FE.js` (10 numeric, 7 matching), topics fluids, kmg, na, caphos; Exam 1 paper (28 q), now active.
+- DiPiro 13e Ch 70 and 72 compared (subagent, full read); conflicts in `note` fields and OPEN_QUESTIONS 9.
+- `src/browser_test.js`: the storage-denied check assumed `TOPICS[0]` opens on a multiple-choice item; with `fluids` first, a numeric or matching item drawn first failed it at random. Patched the same way as the kit pull request (fix/denied-storage-typed-first); the next kit update brings the merged version.
+- Checks: 38 PASS, 0 FAIL, 0 NOT RUN, 1 REPORT (explain_check: 98 of 133 questions with at least one explanation issue).

@@ -15,6 +15,27 @@
    Dr. Long’s AKI questions are in q2_AKI.js; every cite names the deck and slide.
    ========================================================================== */
 const TOPICS = [
+ {id:'fluids', name:'Fluids', prof:'Beck', open:true,
+  cite:'Fluid and Electrolytes (Mon 1/4\u2013Thu 1/7) \u2014 Fluid_Electrolytes_STUDENT_2027.pdf',
+  subs:[
+   {id:'water',   name:'Body water, osmolality and IV fluids',      cite:'slides 6\u201316'},
+   {id:'therapy', name:'Fluid therapy and volume disorders',        cite:'slides 17\u201323'}]},
+ {id:'kmg', name:'Potassium and magnesium', prof:'Beck', open:true,
+  cite:'Fluid and Electrolytes \u2014 Fluid_Electrolytes_STUDENT_2027.pdf, slides 24\u201354',
+  subs:[
+   {id:'hypok',  name:'Hypokalemia',     cite:'slides 25\u201331'},
+   {id:'hyperk', name:'Hyperkalemia',    cite:'slides 32\u201347'},
+   {id:'mg',     name:'Hypomagnesemia',  cite:'slides 48\u201354'}]},
+ {id:'na', name:'Sodium', prof:'Beck', open:true,
+  cite:'Fluid and Electrolytes \u2014 Fluid_Electrolytes_STUDENT_2027.pdf, slides 55\u201384',
+  subs:[
+   {id:'hyper', name:'Hypernatremia', cite:'slides 57\u201367'},
+   {id:'hypo',  name:'Hyponatremia',  cite:'slides 68\u201384'}]},
+ {id:'caphos', name:'Phosphorus and calcium', prof:'Beck', open:true,
+  cite:'Fluid and Electrolytes \u2014 Fluid_Electrolytes_STUDENT_2027.pdf, slides 85\u2013102',
+  subs:[
+   {id:'phos', name:'Hypophosphatemia',          cite:'slides 85\u201390'},
+   {id:'ca',   name:'Hypo- and hypercalcemia',   cite:'slides 91\u2013102'}]},
  {id:'aki', name:'Acute kidney injury', prof:'Long', open:true,
   cite:'AKI (Tue 1/19) \u2014 AKI_lecture_spring_2027_students.pdf',
   subs:[

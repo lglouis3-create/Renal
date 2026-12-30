@@ -121,11 +121,18 @@ const COURSE = {
   professors: ['Long', 'Smith', 'Beck', 'Yendapally'],
 
   lectures: [
+    {id:'FE', deck:'Fluid_Electrolytes_STUDENT_2027.pdf', label:'Fluid and electrolytes (Mon 1/4\u2013Thu 1/7)', prof:'Beck', exam:1, module:'Beck'},
     {id:'AKI', deck:'AKI_lecture_spring_2027_students.pdf', label:'AKI and drug-induced nephrotoxicity (Tue 1/19)', prof:'Long', exam:2, module:'Long'},
     {id:'DIAL', deck:'Dialysis_Lecture_2027_students.pdf', label:'Medications in dialysis (Tue 2/2)', prof:'Long', exam:4, module:'Long'},
   ],
 
   exams: [
+    {id:'exam1', name:'Exam 1 (fluids and electrolytes)', date:'Mon 1/11, 10:30 am', when:'2027-01-11T10:30',
+     questions:28, minutes:null, sata:0,
+     blurb:'Exam 1 has 40 questions in 60 minutes; 28 of them are on Dr. Beck\u2019s fluids and electrolytes lectures. This paper covers only those until the acid-base deck arrives.',
+     pools:[
+       {key:'fe', name:'Beck: fluids and electrolytes', marks:28, filter:{exam:1}},
+     ]},
     {id:'exam2', name:'Exam 2 (Dr. Long section)', date:'Mon 1/25, 9:30 am', when:'2027-01-25T09:30',
      questions:13, minutes:null, sata:0,
      blurb:'Exam 2 has 60 questions in 90 minutes; 13 of them are on Dr. Long\u2019s AKI and drug-induced nephrotoxicity lecture. This paper covers only that lecture until the other Exam 2 decks arrive.',
@@ -139,7 +146,7 @@ const COURSE = {
        {key:'dial', name:'Long: medications in dialysis', marks:12, filter:{exam:4}},
      ]},
   ],
-  activeExam: 'exam2',
+  activeExam: 'exam1',
 
   skills: [
     {id:'recall', label:'Recall the fact',            short:'Recall'},
@@ -154,7 +161,7 @@ const COURSE = {
   scheduler: {model:'concept'},
 
   files: ['atlas.js', 'diagrams.js',
-          'q1_topics.js', 'q2_AKI.js', 'q3_dialysis.js'],                 // add each new question file here, in order
+          'q1_topics.js', 'q2_AKI.js', 'q3_dialysis.js', 'q4_FE.js'],                 // add each new question file here, in order
 
   tools: {citeAliases:{}, citeLectures:{}, citeBareMap:{},   // the course's tables for cite_check.py,
           explainTerms:[], harvestMasks:[]},                  // explain_check.js and harvest_mask.py

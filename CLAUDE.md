@@ -1,6 +1,6 @@
 # PHAR 4345 Pharmacotherapeutics IV: Renal Disorders (Spring 2027) — exam drill
 
-State as of 2026-12-29, after two ingests (Long AKI, Long dialysis; not published).
+State as of 2026-12-30, after three ingests (Beck F&E, Long AKI, Long dialysis; not published).
 
 - Repository created 2026-12-13 by Claude in Louis's Chrome (github.com/new), public.
   GitHub Pages is not switched on yet: there is no site until the first lecture's
@@ -11,10 +11,14 @@ State as of 2026-12-29, after two ingests (Long AKI, Long dialysis; not publishe
   Questions in `src/q2_AKI.js` (topics `aki`, `dikd`). Sample questions removed.
 - Second ingest 2026-12-29: Long's dialysis deck (`Dialysis_Lecture_2027_students.pptx` -> `src/decks/...pdf`,
   47 slides, 22 with blanks). Questions in `src/q3_dialysis.js` (topic `dial`). Canvas "Study Tools: coming soon".
-- `course.js` exams: "Exam 2 (Dr. Long section)" 13 q and "Exam 4 (Dr. Long dialysis section)" 12 q, untimed,
-  until the other decks exist. activeExam exam2.
+- Third ingest 2026-12-30: Beck's `Fluid_Electrolytes_STUDENT_2027.pptx` (102 slides, no blanks; equations on
+  slides 8, 65, 76, 79 are images or OMML, read from the pptx). Questions in `src/q4_FE.js` (topics fluids, kmg, na,
+  caphos). DiPiro Ch 70 (1lDqNfTW9dm__D9Z1uEfDAkd-VE0UfqYu) and Ch 72 (15M97_0iU_KTtdehz7qGICLvwtccvK1ml) compared;
+  no DiPiro Ch 71 (calcium/phosphate) in the Drive folder.
+- `course.js` exams: "Exam 1 (fluids and electrolytes)" 28 q, "Exam 2 (Dr. Long section)" 13 q and "Exam 4 (Dr. Long
+  dialysis section)" 12 q, all untimed until the other decks exist. activeExam exam1.
 - Both Long decks are student versions with fill-in blanks; no question keys a blank-only word.
-- Counts: 79 course questions (49 AKI, 30 dialysis), 0 images, 2 lectures ingested. Nothing published; Pages off.
+- Counts: 133 course questions (54 F&E, 49 AKI, 30 dialysis), 0 images, 3 lectures ingested. Nothing published; Pages off.
 - DiPiro 13e Ch 64, 68 (2026-12-28) and Ch 67 (2026-12-29, id 1EJmCFHE9Xpwk27RVpOavyiki3PyxXTpU) compared
   against the decks; conflicts in OPEN_QUESTIONS. Drive: `Renal /Slides/Exam 1..4` subfolders; DiPiro folder
   1ITcrZCqc_9lIn7kmhppSsLsCrUNk-yuh (Ch64 1Px_v1Tr3YTXT-2RSviyox3-gVrmQYxN0, Ch68 1kqa3P0Ry0o8TNFgpQdhVFKJTSGNBapwo).
@@ -114,10 +118,10 @@ Use: practice exams mirror these counts per professor and topic (core `exams[].p
   exam-groups folders split by the same professor rows.
 
 ## Waiting on Louis
-- Louis's yes on the 79 Long questions (AKI, dialysis) (shown at /preview/ once Pages is on; asks-first rule for content).
+- Louis's yes on the 133 questions (Beck F&E, Long AKI, Long dialysis) (shown at /preview/ once Pages is on; asks-first rule for content).
 - The 1/19 AKI and 2/2 dialysis transcripts or filled-in slides; the Sample AKI Staging Questions answer key;
   the dialysis Study Tools when Canvas posts them.
-- The other decks (Beck Exam 1 decks; Smith, Yendapally, Beck Exam 2 decks; Long dialysis and transplant).
+- The other decks (Beck acid-base deck; Smith, Yendapally, Beck Exam 2 decks; Long dialysis and transplant).
 
 ## Course drug list (Drive, added by Louis 2026-12-17)
 `PT+IV+Renal+Drug+List+2027.xlsx` (Drive id 1LKOyIfCW7A3b9d72ZQ1ISQfP-zht5OpH; file author Dr. Helen E. Smith):
