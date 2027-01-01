@@ -38,3 +38,4 @@
 - DiPiro 13e Ch 70 and 72 compared (subagent, full read); conflicts in `note` fields and OPEN_QUESTIONS 9.
 - `src/browser_test.js`: the storage-denied check assumed `TOPICS[0]` opens on a multiple-choice item; with `fluids` first, a numeric or matching item drawn first failed it at random. Patched the same way as the kit pull request (fix/denied-storage-typed-first); the next kit update brings the merged version.
 - Checks: 38 PASS, 0 FAIL, 0 NOT RUN, 1 REPORT (explain_check: 98 of 133 questions with at least one explanation issue).
+- 2027-01-01: `src/optional_test.js` and `src/browser_test.js` match kit PR #135 (typed first item; subtopics of about 3 questions). optional_test 54 passed.
